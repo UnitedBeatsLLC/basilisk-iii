@@ -46,6 +46,17 @@ toolchains pinned · **local model runtime (Ollama + llama.cpp builds tuned for 
 curated model set pre-downloaded (a top open coding model, a top general model, an image model stack —
 ComfyUI configured with working workflows) · Jupyter lab · TormentNexus/HyperNexus harness.
 
+**Swappable local-model stack (founding spec, named explicitly):** the local models are not a fixed
+install — they are a *stack the buyer swaps*. Giant open models of the **DeepSeek / GLM class** are
+loaded onto the machine and **swapped in and out** as the work demands (and as the catalog updates),
+running on the Linux side under the custom harness. Robert's framing: you buy the hardware, figure
+out the software stack — *"some thing of Linux with some custom… harness. It's all custom at that
+point, it's like hot rods."* Model-swapping is a first-class feature of the environment: pinned,
+tested model builds in the update channel (§6), one-command swap, no re-configuration of the tools
+that call them — the MCP layer points at whichever model is loaded.
+
+*Source: founding recording — transcript-2026-12-03-phone.md, 00:18:31.*
+
 ### Office, knowledge & life
 LibreOffice · Obsidian vault pre-structured · Thunderbird · password manager (Bitwarden) · backup
 suite (restic) configured to the buyer's NAS/cloud or the archive drive · PDF toolchain.
@@ -72,6 +83,31 @@ models) ships with these MCP servers **installed, configured, and smoke-tested**
 Rules baked into the harness config: **project files always land in buyer-owned folders** (never a
 walled garden), destructive actions ask first, every AI session is logged to a local transcript the
 buyer owns.
+
+**Capability-awareness (the endgame behavior, designed into the harness):** the harness maintains a
+live inventory of what this machine can actually do — every installed tool, every MCP server, every
+loaded/swappable local model (§2) — and is allowed to *offer* work from that inventory proactively,
+not just answer requests. Robert's founding example: *"Do you want me to turn this into a cinematic
+retail quality video for you, sir?… because it knows that it has that ability to do it immediately
+for free on the machine it's on."* An offer is only made when the capability is really installed and
+smoke-tested — the honesty rule (DESIGN.md §10) applies to the AI's offers too. This is the behavior
+the consolidated "best computer" endgame is built around (DESIGN.md §8A).
+
+*Source: founding recording — transcript-2026-12-03-phone.md, 00:20:09–00:22:04.*
+
+## 3A. The dedicated AI box (founding form factor — software side)
+
+The founding recording describes a separable form factor for this same software: a **single-purpose,
+compartmentalized AI unit** that sits apart from the buyer's primary machine. Jobs are *thrown at
+it*; it runs them autonomously; heavy inference/render work never disturbs the primary machine; and
+the unit is removable/returnable **as a whole** — unplug it, the primary machine is untouched; plug
+it back, the lab is back. Software-wise it is this environment's Linux side (§1) standing alone: the
+local-model stack (§2), the MCP servers (§3) exposed over the local network to the primary machine,
+and the same golden-image/update mechanism (§6), so a returned unit is re-imaged to a known state.
+Recorded here as founding vision / roadmap — it is **not a current tier and has no price** (product
+framing: DESIGN.md §8A).
+
+*Source: founding recording — transcript-2026-12-03-phone.md, 00:19:07.*
 
 ## 4. The custom-patches program — what "vastly improved" concretely means
 

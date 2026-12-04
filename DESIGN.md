@@ -53,6 +53,27 @@ every release improves the open-source suite in ways that compound; (3) the curr
 (4) config-as-code: every unit is reproducible from our repo, so support is debugging a known system,
 not archaeology on a stranger's PC.
 
+### The replication model — "selling the master sword"
+
+The founding metaphor, in Robert's words: *"We are selling the master sword… we can copy and paste it
+and sell it for like $50,000 each to rich people."* There is **one master design** — one hardware
+configuration, one golden image, one harness, one curriculum — perfected once, then **replicated per
+buyer**. That is what config-as-code (moat point 4) actually buys commercially: the second unit is
+not a new invention, it's a copy of a proven one, and every improvement to the master flows to every
+copy through the update channel. The craft is in the master; the business is in the replication.
+
+*Source: founding recording — transcript-2026-12-03-phone.md, 00:01:14.*
+
+### One product, carried forward by updates, not variants
+
+Stated plainly on the founding tape: *"We're one product… and then just like switch them to the new
+update."* BASILISK III is a **single product line carried forward by updates** — buyers are moved
+forward to the new update, not stranded on a variant or upsold a successor model to stay current.
+Tiers differ in hardware and service level at purchase time; the *product* — the environment, the
+harness, the patch stream — is one, and it evolves as one.
+
+*Source: founding recording — transcript-2026-12-03-phone.md, 00:40:26.*
+
 ## 5. Tiers
 
 | Tier | Price | What it is |
@@ -81,6 +102,33 @@ for a studio team.
 platform fees ≈ $3,200 + assembly/imaging/QA labor + 10 lessons + 2 years of updates. $40,000 is the
 lowest round price where "THE BEST" survives the actual market. If component prices fall, backers
 receive upgrade credits — published policy, not a promise whispered at checkout.
+
+**Margin philosophy (founding):** *"The skill is half of it. The hardware is just expensive."* And on
+pricing: *"Name your value first."* The BOM is the visible cost; the product being paid for is the
+skill — the configuration, the harness, the patches, the lessons. Pricing therefore starts from the
+value of the expertise, not from parts-plus-a-markup.
+
+*Source: founding recording — transcript-2026-12-03-phone.md, 01:01:44.*
+
+### Founding math vs. street-price math (reconciled, Dec 3, 2026)
+
+Robert's founding estimate on the tape: *~6 machines a year at ~$30K profit each ≈ $180K* — "all you
+need is like three of those a year… or like one every two months. Six a year… that's $180,000 for
+just setting those up at 30 grand profit."
+
+PARTS.md's verified Dec 3, 2026 street-price math does not support $30K profit per machine:
+contribution is **≈ $8,735 per flagship** and **≈ $8,383 per APEX**, *before* assembly/imaging labor
+and lessons. The founding estimate assumed a margin the real Dec-2026 component market (GPU/RAM
+spike) does not leave in the hardware.
+
+Reconciled honestly: at the real per-unit contribution, **$180K/year needs ~21 flagship units, not
+6** — or the gap closes another way: Environment-tier volume (near-zero COGS, $1,499 a copy), Studio
+volume, lesson/add-on revenue, or higher prices. The founding vision (a small number of high-skill
+builds carrying the business) still works as a *direction*; the tape's per-unit profit figure is a
+founding estimate, superseded for planning by PARTS.md. No PARTS.md numbers are changed by this note.
+
+*Sources: founding estimate — transcript-2026-12-03-phone.md, 01:01:01; reconciliation — PARTS.md,
+Dec 3, 2026.*
 
 ## 6. What's in the box (flagship)
 
@@ -115,6 +163,34 @@ every lesson kept by the buyer. **"You keep the project files" is a product pill
 - **Trade-up:** within 24 months, flagship buyers can credit 50% of their tower's then-current parts
   value toward the next flagship build. (Terms finalized in campaign FAQ.)
 
+## 8A. Founding form factors: the dedicated AI box, and the consolidation endgame
+
+Two form-factor ideas from the founding recording frame where the product goes. Neither is a current
+tier and neither carries a price; they are recorded here as the founding vision / roadmap so the
+design's direction is on paper.
+
+**The dedicated AI box.** Before the all-in-one machine, Robert described a *separate, single-purpose
+AI unit*: a compartmentalized box you **throw jobs at** — it runs that one job autonomously, sits
+apart from your primary computer so heavy AI work *"doesn't affect the work"* you're doing, and is
+*"really easy to remove it and put it back… as a whole unit"* — removable/returnable as a complete
+unit. As a product form it's the separable version of the same thesis: the harness and the local
+models live in their own appliance, and the buyer's main machine stays theirs. (Software side:
+SOFTWARE.md §3A.)
+
+**The consolidation endgame — and an AI that knows what it can do.** The endgame reverses the split:
+*"Eventually I would want to consolidate them all into one machine because why not"* — one computer
+with everything installed (the tape names Unity, Unreal, Ableton, Adobe) that *"can generate any
+type of file or data or creation I want… it has everything installed."* The defining behavior is
+**proactive capability-awareness**: the AI on the machine *knows its own capability inventory* and
+offers work it can actually do, immediately and locally — Robert's example: *"Do you want me to turn
+this into a cinematic retail quality video for you, sir?… because it knows that it has that ability
+to do it immediately for free on the machine it's on."* His verdict on that machine: *"So that's the
+best computer."* This is the stated endgame the current tiers are steps toward: a machine whose AI
+doesn't wait to be asked about tools it has — it offers them.
+
+*Sources: founding recording — transcript-2026-12-03-phone.md, 00:19:07 (AI box), 00:20:09–00:22:04
+(consolidation + proactive capability-awareness).*
+
 ## 9. Renders (AI-generated concept renders — disclosed as renders everywhere they appear)
 
 Indiegogo requires accurate product-stage declaration; these are **concept renders of the decided
@@ -143,6 +219,16 @@ them the week the prototype is built (BUILD.md timeline).
    Recommendation: it lives on the *inside* — the builder's plate / boot splash easter egg for owners —
    where it's a wink between us and the buyer, not the headline strangers judge. Campaign headline stays
    premium. (Robert's call; flagged, not buried.)
+7. **The honesty rule (brand principle, verbatim from the founder):** *"I won't claim that it is
+   perfect… we can always make it better. Always. But what I'm saying is, out of the box, a lot of
+   stuff works. And it works really well. And it's all pre-configured for you."* This is a marketing
+   principle, not just a caveat: we never claim perfection, we claim a machine that works — really
+   well — out of the box, and improves from there. The internal positioning line from the same
+   conversation — *"the most powerful toy out of the box for someone who has too much money,"* the
+   *"toy of the century"* — is how we talk about it among ourselves; like the joke slogan in item 6,
+   it stays internal. Public copy keeps the premium, honest framing (see CAMPAIGN.md).
+
+   *Source: founding recording — transcript-2026-12-03-phone.md, 00:41:04–00:42:47.*
 
 ## 11. Names & assets
 

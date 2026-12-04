@@ -47,6 +47,26 @@ The product is the environment, not the silicon: the image, patches, MCP wiring,
 versioned software that *updates*, on a modular WRX90 platform whose upgrade path is a slot, not a new
 machine.
 
+## Founding vision (from the Dec 3, 2026 founding recording)
+
+- **Selling the master sword** — one master design, replicated per buyer: *"copy and paste it."*
+  The craft is in the master; the business is in the replication (DESIGN.md §4).
+- **One product, carried forward by updates, not variants** — buyers are switched to the new update,
+  never stranded on a model year.
+- **Swappable local-model stack** — giant local models (DeepSeek / GLM class) loaded and swapped on
+  the machine, Linux + custom harness: *"it's like hot rods"* (SOFTWARE.md §2).
+- **The dedicated AI box** — a separable, single-purpose unit: throw jobs at it, it runs them
+  autonomously, it never disturbs your primary machine, and it removes/returns as a whole unit.
+  Founding roadmap, not a current tier (DESIGN.md §8A, SOFTWARE.md §3A).
+- **The endgame** — everything consolidated into one machine whose AI *knows its own capability*
+  and offers work proactively: *"Do you want me to turn this into a cinematic retail quality video
+  for you, sir?"* (DESIGN.md §8A).
+- **The honesty rule** — *"I won't claim that it is perfect… out of the box, a lot of stuff works.
+  And it works really well. And it's all pre-configured for you."* (DESIGN.md §10.)
+
+Full treatment with timestamp citations: DESIGN.md and SOFTWARE.md. Source:
+[transcript-2026-12-03-phone.md](transcript-2026-12-03-phone.md) (DESIGN NOTES section).
+
 ## This package
 
 | File | What it is |
