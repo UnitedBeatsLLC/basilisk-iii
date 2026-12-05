@@ -128,10 +128,9 @@ block (5 hrs, $1,000) · on-site setup day ($1,500 + travel) · extra Environmen
 - **QA gate:** no unit ships unless its own AI harness, unattended, builds a DAW track, cuts a
   captioned video, generates an image, and compiles a game scene — on that unit's own silicon.
   Unit 001 passes first; Units 002/003 do not commit before it does.
-- **DRAFT-TERMS — deposit (Robert to confirm before this is final):** proposed **50% deposit to
-  start, balance before shipment; the deposit is non-refundable once parts ordering begins**
-  (parts are ordered against it immediately). *This deposit term is a DRAFT in this document —
-  it is not a final legal term until Robert confirms it.*
+- **Deposit (FINAL):** **50% deposit to start, balance due before shipment; the deposit is
+  non-refundable once parts ordering begins** (parts are ordered against it immediately).
+  *Approved by Robert, Dec 5, 2026 — final policy.*
 - **Warranty boundary:** hardware components carry their **manufacturer warranties** (registered
   to the buyer, paperwork in the box) **plus our build/QA warranty on the integration** — if we
   assembled or configured it wrong, we fix it. The **software environment is provided as-is** per
@@ -161,7 +160,7 @@ at order. Insured, signature required. Environment is digital, worldwide. **Orde
 Dec 10 target pre-Christmas US delivery** — a target, not a guarantee; a small slip is possible
 and pre-disclosed (Wave 1 Terms).
 **Refunds?** Full refund any time before your unit enters production. Once production starts,
-the deposit terms in Wave 1 Terms above apply (DRAFT until Robert confirms). Hardware carries
+the deposit terms in Wave 1 Terms above apply (final terms — approved by Robert, Dec 5, 2026). Hardware carries
 manufacturer warranties plus our build/QA warranty on integration (see Wave 1 Terms).
 **Is the AI-generated imagery disclosed?** Yes — the renders on this page are AI-generated concept
 renders of the exact decided configuration, labelled as such. Unit 001 photos replace them.
@@ -202,7 +201,7 @@ hardware follows cleared funds and the gate, never the other way around.*
 
 - [x] Council consensus accepted (Dec 5, 2026) — replan adopted, this document updated
 - [x] APEX repriced $49,999 → $57,999; APEX inquiry-only in Wave 1; Studio / World Kit out of Wave 1
-- [ ] **Confirm the DRAFT deposit terms** in Wave 1 Terms above (50% to start, non-refundable once parts ordering begins) — or mark changes
+- [x] **Deposit terms confirmed FINAL** (Dec 5, 2026, approved by Robert): 50% deposit to start, balance due before shipment, non-refundable once parts ordering begins
 - [ ] QA-gate rehearsal on pink, Dec 5–7 (BUILD.md §4A) — spare NVMe only, never pink's working drives
 - [ ] Publish the rehearsal recording + timestamped QA log to the sales pages as the proof asset
 - [ ] Confirm the joke slogan stays OFF the public pages (DESIGN.md §10 — builder's-plate easter egg only)
