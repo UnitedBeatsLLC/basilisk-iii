@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- BASILISK III — Google Merchant Center product feed (built Dec 5, 2026).
+     Upload in Merchant Center > Products > Feeds. Custom-built machines: no GTIN exists,
+     so identifier_exists=no with brand + MPN per Google spec for custom goods.
+     Product images are CONCEPT RENDERS of the decided configuration (disclosed on the
+     product pages). Shipping: US lower-48 included on hardware tiers (price 0).
+     Tax: not specified in feed — set tax settings in Merchant Center (see GOOGLE-SHOPPING-SETUP.md). -->
+<rss version="2.0" xmlns:g="http://base.google.com/ns/1.0">
+  <channel>
+    <title>BASILISK III — United Beats LLC</title>
+    <link>https://unitedbeats.org/basilisk_iii/</link>
+    <description>BASILISK III (THE BEST COMPUTER) — flagship AI creative workstations by United Beats LLC. Hardware is the vessel; the preinstalled, MCP-wired software environment is the product.</description>
+
+    <item>
+      <g:id>basilisk-iii-flagship</g:id>
+      <g:title>BASILISK III Flagship — THE BEST COMPUTER (Threadripper PRO 64-Core, RTX 5090, 256GB ECC)</g:title>
+      <g:description>Flagship creative workstation: AMD Threadripper PRO 9985WX 64-core, 256GB ECC RAM, NVIDIA RTX 5090 32GB, 16TB NVMe flash, RME Babyface Pro FS. Ships with the BASILISK III environment: 250 curated programs, 103 plugins, 18 local model sets and 28 MCP servers preinstalled, configured and QA-tested, with an AI harness that drives the software live. 10 lessons and 2 years of environment updates included. Built to order in Michigan by United Beats LLC; every unit passes an unattended AI acceptance QA gate before shipping. Order terms: 50% deposit ($20,000) to start, balance due before shipment, deposit non-refundable once parts ordering begins. Product images are concept renders of the decided configuration.</g:description>
+      <g:link>https://unitedbeats.org/basilisk_iii/</g:link>
+      <g:image_link>https://unitedbeats.org/basilisk_iii/assets/hero.png</g:image_link>
+      <g:additional_image_link>https://unitedbeats.org/basilisk_iii/assets/front.png</g:additional_image_link>
+      <g:additional_image_link>https://unitedbeats.org/basilisk_iii/assets/internals.png</g:additional_image_link>
+      <g:condition>new</g:condition>
+      <g:availability>preorder</g:availability>
+      <g:price>40000.00 USD</g:price>
+      <g:brand>United Beats</g:brand>
+      <g:mpn>BASILISK-III-FLAGSHIP</g:mpn>
+      <g:identifier_exists>no</g:identifier_exists>
+      <g:google_product_category>Electronics &gt; Computers &gt; Desktop Computers</g:google_product_category>
+      <g:shipping>
+        <g:country>US</g:country>
+        <g:service>Insured freight (lower 48 included)</g:service>
+        <g:price>0.00 USD</g:price>
+      </g:shipping>
+    </item>
+
+    <item>
+      <g:id>basilisk-iii-apex</g:id>
+      <g:title>BASILISK III APEX (RTX PRO 6000 Blackwell 96GB, Threadripper PRO 64-Core, 256GB ECC)</g:title>
+      <g:description>The flagship with one swap: NVIDIA RTX PRO 6000 Blackwell 96GB in place of the RTX 5090 — 70B-class local models and full video pipelines entirely in VRAM. Same board, case, storage and build procedure; numbered builder's plate. Wave 1: INQUIRY ONLY (wire quote) — this listing is informational; there is no online checkout for APEX. Product images are concept renders of the decided configuration.</g:description>
+      <g:link>https://unitedbeats.org/basilisk_iii/</g:link>
+      <g:image_link>https://unitedbeats.org/basilisk_iii/assets/front.png</g:image_link>
+      <g:additional_image_link>https://unitedbeats.org/basilisk_iii/assets/hero.png</g:additional_image_link>
+      <g:condition>new</g:condition>
+      <g:availability>preorder</g:availability>
+      <g:price>57999.00 USD</g:price>
+      <g:brand>United Beats</g:brand>
+      <g:mpn>BASILISK-III-APEX</g:mpn>
+      <g:identifier_exists>no</g:identifier_exists>
+      <g:google_product_category>Electronics &gt; Computers &gt; Desktop Computers</g:google_product_category>
+      <g:shipping>
+        <g:country>US</g:country>
+        <g:service>Insured freight (lower 48 included)</g:service>
+        <g:price>0.00 USD</g:price>
+      </g:shipping>
+    </item>
+
+    <item>
+      <g:id>basilisk-iii-environment</g:id>
+      <g:title>BASILISK III — The Environment (Software Image: 250 Programs + AI/MCP Harness)</g:title>
+      <g:description>The BASILISK III software environment as a supported image for your own machine (minimum spec applies): 250 curated programs across 28 categories, a 103-plugin library, 18 local model sets pre-downloaded, and 28 MCP servers wired and smoke-tested — "curated ultimate: the best tool for every job, all QA-tested." Remote install assist, 4 lessons, 1 year of environment updates. Digital delivery; orderable now at the sale price via Stripe checkout on the product page.</g:description>
+      <g:link>https://unitedbeats.org/basilisk_iii/</g:link>
+      <g:image_link>https://unitedbeats.org/basilisk_iii/assets/desk-setup.png</g:image_link>
+      <g:condition>new</g:condition>
+      <g:availability>in_stock</g:availability>
+      <g:price>1499.00 USD</g:price>
+      <g:sale_price>999.00 USD</g:sale_price>
+      <g:brand>United Beats</g:brand>
+      <g:mpn>BASILISK-III-ENVIRONMENT</g:mpn>
+      <g:identifier_exists>no</g:identifier_exists>
+      <g:google_product_category>Software &gt; Computer Software</g:google_product_category>
+      <g:shipping>
+        <g:country>US</g:country>
+        <g:service>Digital delivery</g:service>
+        <g:price>0.00 USD</g:price>
+      </g:shipping>
+    </item>
+
+  </channel>
+</rss>

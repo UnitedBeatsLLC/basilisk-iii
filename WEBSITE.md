@@ -7,6 +7,58 @@ All renders labelled as concept renders wherever used.*
 
 ---
 
+## LIVE STATE — Dec 5, 2026 web bundle (retheme + WP page + checkout + Google Shopping)
+
+*The Dec 4 bundle Robert re-authorized from the basilisk iii chat, executed Dec 5, 2026:*
+
+- **RETHEME (WS1):** all five deployed pages (unitedbeats.org/.site/.online `/basilisk_iii/`,
+  robertpelloni.com `/basilisk_iii/` + `/shop/`) rethemed in place — "luxury × hyper":
+  obsidian-black ground, ivory text, gold Cinzel display type with an animated gold sheen,
+  acid-green accents, a gold→green→violet animated hairline under the hero, glow hovers;
+  restrained spacing, no clutter, mobile overflow-guarded. Marker in the CSS:
+  `b3-retheme-2026-12-05`. The software section now carries catalog v2 in summary:
+  **250 programs · 28 categories · 103 plugins · 18 model sets · 28 MCP servers** —
+  "Curated ultimate: best tool for every job, all QA-tested," linking SOFTWARE.md in the repo.
+  The artifact source (`~/workspace/ts-spaces/basilisk-iii/index.html`) was SYNCED to the
+  rethemed deployed build, replacing the stale $49,999 source — a future redeploy can no
+  longer revert price, terms, metadata, or theme. Backup before edits:
+  `/root/basilisk-webbundle-backup-2026-12-05.tar.gz` on the Hetzner box.
+- **WORDPRESS (WS2):** real WP Page **"BASILISK III — The Best Computer"**
+  (post 44961, slug `basilisk-iii`, published, hero render as featured image) at
+  **https://robertpelloni.com/basilisk-iii/** — tiers at current prices, catalog v2 counts,
+  deposit-terms line, CTAs to /shop/ and /basilisk_iii/. Site menu ("Menu", the site's only
+  WP menu, 20 items) gained **BASILISK III → /basilisk-iii/** as its last item. Pinned post
+  **"Top" (41839)**: "BASILISK III" appended to the first-paragraph centered link row after
+  "My Dad's Business Rules" (same style, target _blank, rel noopener) → /basilisk-iii/;
+  verified live on /top/; pre-edit backup at `/root/top-41839-backup-2026-12-05.html`.
+- **CHECKOUT (WS3):** Stripe Payment Links (live, United Beats LLC account):
+  Environment Early Bird $999 — https://buy.stripe.com/9B628r2WafXE71oh1F4800b ·
+  Environment $1,499 — https://buy.stripe.com/4gMbJ18gufXE5Xk12H48009 ·
+  Flagship DEPOSIT $20,000 (50% of $40,000; product labelled "DEPOSIT (50%)" with the
+  balance-before-shipment + non-refundable-once-parts-ordered terms in its description) —
+  https://buy.stripe.com/bJedR9fIWfXE0D06n14800a.
+  All collect name/address + phone; email is collected by Stripe Checkout itself.
+  Wired into all five pages: Environment card (both order buttons), Flagship card
+  ("Reserve yours — $20,000 deposit"), configurator CTA (dynamic per tier), and the FAQ
+  gained the final terms line: *"Orders: 50% deposit to start, balance due before shipment;
+  deposit non-refundable once parts ordering begins."* APEX stays inquiry-only (button
+  routes to the WP page); no links for Studio/World Kit. JSON-LD availability updated:
+  Environment `InStock`, Flagship `LimitedAvailability` (offer = the machine at $40,000;
+  the checkout collects its deposit), APEX/Studio/World Kit unchanged `PreOrder`.
+- **GOOGLE SHOPPING (WS4):** Merchant Center feed built — `google-merchant-feed.xml`
+  (Flagship $40,000 preorder · APEX $57,999 preorder/inquiry-noted · Environment
+  $1,499 with $999 sale_price, in_stock; brand United Beats, MPN per tier,
+  identifier_exists=no; render images; US shipping included on hardware). Sitemaps:
+  WP page auto-included in robertpelloni.com wp-sitemap; supplementary
+  `basilisk-sitemap.xml` (static /basilisk_iii/ + /shop/ + /basilisk-iii/) live on
+  robertpelloni.com and unitedbeats.org; robertpelloni.com robots.txt references both
+  sitemaps. NO Google verification found on either domain — Merchant Center account
+  creation + URL claim/verify + feed upload remain Robert-only steps, written up step by
+  step in **GOOGLE-SHOPPING-SETUP.md** (with the honest caveat: listing is achievable;
+  Google picks the queries; a high→low price sort puts $40K–$58K at the top by arithmetic).
+
+---
+
 ## HERO
 
 **THE BEST COMPUTER**
