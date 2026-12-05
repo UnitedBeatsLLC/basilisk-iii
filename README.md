@@ -33,7 +33,7 @@ It's real, it's ours, and it's the floor of what this machine does on day one.
 | **THE ENVIRONMENT** (image-only) | $1,499 (Early Bird $999, first 100) | The complete software environment + AI/MCP harness as a supported installer/image for your own machine, remote install assist, 4 lessons, 1 yr updates. |
 | **STUDIO** | $14,999 | 9950X3D / 128GB / RTX 5080 / 8TB flash workstation, full environment, 8 lessons, 1 yr Environment subscription. |
 | **THE BEST COMPUTER** (flagship) | $40,000 | Threadripper PRO 9985WX 64-core / 256GB ECC / RTX 5090 / 16TB flash / RME audio, full environment + every add-in, 10 lessons incl. 2 studio sessions, 2 yrs subscription, priority line. |
-| **BASILISK III APEX** | $49,999 | The flagship with one swap: **RTX PRO 6000 Blackwell 96GB** in place of the RTX 5090 — 70B-class local models and full video pipelines entirely in VRAM. Same everything else, numbered builder's plate. |
+| **BASILISK III APEX** | $57,999 | The flagship with one swap: **RTX PRO 6000 Blackwell 96GB** in place of the RTX 5090 — 70B-class local models and full video pipelines entirely in VRAM. Same everything else, numbered builder's plate. (Repriced Dec 5, 2026 from $49,999 — council consensus; Wave 1 inquiry-only.) |
 | **TAKE OVER THE WORLD KIT** | $69,999 (limit 10, numbered) | 9995WX 96-core / RTX PRO 6000 96GB / 512GB ECC / 24TB flash, dual 6K monitors, Push 3, white-glove delivery, 12 lessons, 3 yrs subscription, direct line to the builder. |
 
 ## The moat

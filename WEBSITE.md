@@ -1,6 +1,8 @@
 # WEBSITE.md — Landing Page Copy (drop-in)
 
-*Pairs with the Indiegogo campaign; primary job before launch: email capture + proving the demo.
+*Wave 1 direct-sales pages (live on our own sites since Dec 3, 2026; terms updated Dec 5, 2026 —
+council replan: Indiegogo decoupled, Environment-only later if at all). Primary job: sell Wave 1
+(3 flagship slots + Environment) and publish the QA-gate proof.
 All renders labelled as concept renders wherever used.*
 
 ---
@@ -17,7 +19,8 @@ included until you can fly it.
 [ **Get the launch email** ] — email capture: *"Launch night list — specs, prices, and the demo
 track's project file, free."*
 
-*Flagship from $40,000 · Studio $14,999 · The Environment for your own machine $999 early bird*
+*Flagship $40,000 — Wave 1: 3 slots only · The Environment for your own machine $999 early bird ·
+Orders funded by Dec 10 target pre-Christmas US delivery (a target, not a guarantee)*
 
 [hero.png — caption: *Concept render of the flagship configuration. Real photos of Unit 001 land
 the week it's built — we label renders as renders.*]
@@ -55,12 +58,17 @@ everything still opens. That's the point.
 
 | | |
 |---|---|
-| **THE ENVIRONMENT — $999 early bird** | The whole software environment + AI harness for the machine you already own. 4 lessons. |
-| **STUDIO — $14,999** | The workstation, one class down, same brain. 8 lessons. |
-| **THE BEST COMPUTER — $40,000** | The flagship. Everything, maxed. 10 lessons, 2 years of updates. |
-| **TAKE OVER THE WORLD KIT — $69,999** | 96 cores, 96GB GPU, half a terabyte of RAM, white-glove delivery. 10 numbered units. |
+| **THE ENVIRONMENT — $999 early bird** ($1,499 standard) | The whole software environment + AI harness for the machine you already own. 4 lessons. **On sale now.** |
+| **THE BEST COMPUTER — $40,000** | The flagship. Everything, maxed. 10 lessons, 2 years of updates. **Wave 1: 3 slots, direct only.** |
+| **BASILISK III APEX — $57,999** | The flagship with the RTX PRO 6000 Blackwell 96GB. **Wave 1: inquiry / wire-quote only** — not a checkout item. |
+| **STUDIO — $14,999** | Future waves / inquiry only — not a Wave 1 offer. |
+| **TAKE OVER THE WORLD KIT — $69,999** | Future waves / inquiry only — not a Wave 1 offer. 10 numbered units. |
 
-[ **Back it on Indiegogo →** ] · [ **Join the launch list** ]
+[ **Order / inquire →** ] · [ **Join the launch list** ]
+
+*Wave 1 terms, plainly: orders funded by Dec 10 target pre-Christmas US delivery (target, not a
+guarantee); parts are ordered only after your funds clear; no unit ships until it passes our
+4-task AI QA gate on its own silicon.*
 
 ## SECTION — OBSOLESCENCE, ANSWERED
 
@@ -71,7 +79,8 @@ RAM doubles in a slot, a second GPU drops in a slot. You bought a practice, not 
 ## FAQ (short form — full FAQ on the campaign page)
 
 **Can I just buy the parts myself?** Yes — and then buy The Environment tier and get everything
-that makes them a product. **Do my projects require a subscription?** Never. **Is the AI local?**
+that makes them a product. **Will it arrive by Christmas?** Orders funded by Dec 10 *target*
+pre-Christmas US delivery — a target, not a guarantee; we ship only what passes the QA gate. **Do my projects require a subscription?** Never. **Is the AI local?**
 It can be, entirely. **Are those photos real?** They're labelled concept renders until Unit 001 is
 built; then real photos replace them. We'd rather label a render than fake a photo.
 

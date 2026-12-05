@@ -81,18 +81,20 @@ harness, the patch stream — is one, and it evolves as one.
 | **THE ENVIRONMENT** (image-only) | **$1,499** (Early Bird $999, first 100) | The complete software environment + AI/MCP harness as a supported installer/image for your own machine (min spec applies), remote install assist, 4 lessons, 1 yr updates. |
 | **STUDIO** | **$14,999** | 9950X3D / 128GB / RTX 5080 / 8TB flash workstation (PARTS.md), full environment, 8 lessons, 1 yr Environment subscription included. |
 | **THE BEST COMPUTER** (flagship) | **$40,000** | Threadripper PRO 9985WX 64-core / 256GB ECC / RTX 5090 / 16TB flash / RME audio (PARTS.md), full environment + every add-in, 10 lessons incl. 2 in-person-or-live-studio sessions, 2 yrs Environment subscription, priority support line. |
-| **BASILISK III APEX** | **$49,999** | The flagship, unchanged in every slot except one: the RTX 5090 is swapped for the **RTX PRO 6000 Blackwell 96GB** — the card that runs 70B-class local models and full video pipelines entirely in VRAM. Same board, case, storage, RME audio, environment, 10 lessons incl. 2 studio sessions, 2 yrs subscription, priority line, numbered builder's plate. COGS $37,616 (PARTS.md, math shown). |
+| **BASILISK III APEX** | **$57,999** | The flagship, unchanged in every slot except one: the RTX 5090 is swapped for the **RTX PRO 6000 Blackwell 96GB** — the card that runs 70B-class local models and full video pipelines entirely in VRAM. Same board, case, storage, RME audio, environment, 10 lessons incl. 2 studio sessions, 2 yrs subscription, priority line, numbered builder's plate. COGS $37,616 (PARTS.md, math shown). **Repriced Dec 5, 2026** from $49,999 (council consensus — the old price was margin-inverted, see PARTS.md); **Wave 1: inquiry / wire-quote only, not a checkout item.** |
 | **TAKE OVER THE WORLD KIT** | **$69,999** (limit 10, numbered) | 9995WX 96-core / RTX PRO 6000 96GB / 512GB ECC / 24TB flash, dual 6K monitors, Push 3, white-glove delivery & setup, 12 lessons, 3 yrs subscription, direct line to the builder. |
 
 **Why APEX exists (added Dec 3, 2026, Robert's direction):** Robert asked for a ~$50,000 machine he
 can *realistically assemble himself* — he's a self-taught builder (he built pink, his Threadripper
 workstation) who openly skips the wrist strap and doesn't do pretty cable work, and whose skills
-translate anyway. APEX is engineered for exactly that builder: it is **not a new design**. It is the
+translate anyway. (The tier he asked for as ~$50K was repriced to $57,999 on Dec 5, 2026 — the
+$49,999 launch price paid *less* contribution than the flagship on ~$9,551 more capital; see
+PARTS.md.) APEX is engineered for exactly that builder: it is **not a new design**. It is the
 flagship with one GPU swap, so there is one assembly procedure, one imaging pipeline, and one QA gate
 across both tiers — and the known gaps in a self-taught build process (ESD discipline, cable dressing,
 socket torque, connector seating) are closed by process, not by hoping for better habits: see
-BUILD.md §6 "Builder reality." The tier also answers the natural buyer question — "what does another
-$10K get me?" — with the single most feel-able upgrade in the catalog: 96GB of VRAM.
+BUILD.md §6 "Builder reality." The tier also answers the natural buyer question — "what does the step up
+get me?" — with the single most feel-able upgrade in the catalog: 96GB of VRAM.
 
 Add-ons (any tier): second GPU (street + capped fee) · PRO 6000 step-up credit · extra lesson blocks
 ($250/hr, first block discounted) · on-site setup day ($1,500 + travel) · additional Environment seats
@@ -117,12 +119,13 @@ need is like three of those a year… or like one every two months. Six a year�
 just setting those up at 30 grand profit."
 
 PARTS.md's verified Dec 3, 2026 street-price math does not support $30K profit per machine:
-contribution is **≈ $8,735 per flagship** and **≈ $8,383 per APEX**, *before* assembly/imaging labor
+contribution is **≈ $8,735 per flagship** and **≈ $16,383 per APEX** (APEX repriced to $57,999 on
+Dec 5, 2026; at the original $49,999 it was ≈ $8,383), *before* assembly/imaging labor
 and lessons. The founding estimate assumed a margin the real Dec-2026 component market (GPU/RAM
 spike) does not leave in the hardware.
 
 Reconciled honestly: at the real per-unit contribution, **$180K/year needs ~21 flagship units, not
-6** — or the gap closes another way: Environment-tier volume (near-zero COGS, $1,499 a copy), Studio
+6** (or ~11 APEX units at the repriced contribution) — or the gap closes another way: Environment-tier volume (near-zero COGS, $1,499 a copy), Studio
 volume, lesson/add-on revenue, or higher prices. The founding vision (a small number of high-skill
 builds carrying the business) still works as a *direction*; the tape's per-unit profit figure is a
 founding estimate, superseded for planning by PARTS.md. No PARTS.md numbers are changed by this note.
@@ -193,8 +196,8 @@ doesn't wait to be asked about tools it has — it offers them.
 
 ## 9. Renders (AI-generated concept renders — disclosed as renders everywhere they appear)
 
-Indiegogo requires accurate product-stage declaration; these are **concept renders of the decided
-configuration**, and the campaign says so in plain text next to each one. Photos of Unit 001 replace
+Our sales pages declare product stage accurately; these are **concept renders of the decided
+configuration**, and the pages say so in plain text next to each one. Photos of Unit 001 replace
 them the week the prototype is built (BUILD.md timeline).
 
 - [renders/hero.png](renders/hero.png) — hero: glass-side flagship, Threadripper PRO + RTX 5090 visible

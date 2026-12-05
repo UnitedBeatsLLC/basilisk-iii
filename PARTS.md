@@ -62,7 +62,7 @@ backer, no price-risk dumping.
 
 ---
 
-## BASILISK III APEX — $49,999 (the ~$50K tier)
+## BASILISK III APEX — $57,999 (repriced Dec 5, 2026 — inquiry / wire-quote only in Wave 1)
 
 **One swap from the flagship. Everything else is the flagship.** Same ASUS WRX90E-SAGE SE board, same
 Define 7 XL case, same cooling, same storage stack, same RME interface, same licenses — so the
@@ -90,17 +90,24 @@ to learn, document, photograph, and QA; APEX is the flagship with a different ca
 | **APEX landed COGS (raw swap)** | **$37,566** |
 | Builder-process kit consumables, per unit (BUILD.md §6: pre-sleeved cable kit w/ combs $45 + printed torque-sequence & photo-checklist cards $5) | +$50 |
 | **APEX landed COGS (final)** | **$37,616** |
-| **APEX price** | **$49,999** |
-| Less Indiegogo 5% + card processing ≈3% | −$4,000 |
-| **Contribution per unit** (before assembly/imaging labor & lessons, which the price explicitly buys) | **≈ $8,383** |
+| **APEX price** | **$57,999** |
+| Less platform/processing allowance ≈8% (conservative — retained from the Indiegogo-era math; direct wire sales may keep more) | −$4,000 |
+| **Contribution per unit** (before assembly/imaging labor & lessons, which the price explicitly buys) | **≈ $16,383** |
 
 *(The ESD mat + wrist-strap bench kit in BUILD.md §6 is a one-time bench purchase, ~$59 — shop
 equipment, not a per-unit cost, so it is not in COGS.)*
 
+**Reprice note (Dec 5, 2026 — council consensus, adopted by Robert):** at the original $49,999,
+APEX contribution (≈ $8,383) was *less* than the flagship's (≈ $8,735) despite ≈ $9,551 more capital
+tied up per unit — a margin inversion. APEX is repriced to **$57,999** (top of the $54,999–$57,999
+range the council proposed), giving contribution **≈ $16,383** on landed COGS $37,616 — finally
+proportional to the capital and risk. APEX is **not a Wave 1 checkout item**: inquiry / wire-quote
+only (see CAMPAIGN.md Wave 1 scope and REPLAN-2026-12-05.md).
+
 **Why this tier exists:** the PRO 6000's 96GB is the card that runs the big local models (70B-class
 quantized, full video-diffusion pipelines) without spilling to system RAM — it's the single upgrade a
-buyer actually feels, and at $16,000 street it's the honest reason this machine costs ~$50K instead of
-$40K. In the flagship it didn't fit the price; here it *is* the price. Same sourcing rules apply: the
+buyer actually feels, and at $16,000 street it's the honest reason this machine costs $57,999 instead of
+$40,000. In the flagship it didn't fit the price; here it *is* the price. Same sourcing rules apply: the
 PRO 6000 is bought at the NVIDIA Marketplace / qualified-distributor price already sourced above —
 never scalped with backer money; if it's unobtainable in a build window, the backer chooses wait,
 5090 + the difference as upgrade credit, or refund before production.

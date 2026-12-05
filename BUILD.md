@@ -12,8 +12,10 @@ image → automated QA → human QA → ship. If a unit can't be reproduced from
 
 ## 2. The pipeline (see SCHEMATICS.md, diagram C)
 
-1. **Pledge → order**: Indiegogo perk → backer survey (tier, add-ons, lesson scheduling, license name)
-   → unit record created (serial #, tier, wave).
+1. **Order**: direct order through our own sites (Wave 1 channel — no crowdfunding platform) →
+   buyer survey (tier, add-ons, lesson scheduling, license name) → unit record created (serial #,
+   tier, wave). **Order-triggered procurement (§5): parts are ordered only after the buyer's funds
+   have CLEARED.**
 2. **Parts**: BOM per tier (PARTS.md) ordered against the procurement rules (GPU cap, two-supplier
    rule) → parts received → serials logged to the unit record → bench stock photo for the backer
    ("your parts are real" update — also campaign content).
@@ -28,7 +30,8 @@ image → automated QA → human QA → ship. If a unit can't be reproduced from
 
 **Capacity math (honest):** assembly+imaging ≈ 1 day/unit bench time, QA ≈ half a day, lessons are
 calendar time. One bench + one builder ≈ **4–6 flagship-class units/month**. Campaign caps and waves
-are set to that: Flagship wave 1 = 10 units; if demand exceeds caps, later waves get later dates —
+are set to that: **Flagship Wave 1 = 3 units maximum** (council consensus, adopted Dec 5, 2026);
+if demand exceeds caps, later waves get later dates —
 never a promise the bench can't keep.
 
 ## 3. Imaging plan
@@ -61,16 +64,36 @@ backup job runs and restores a test file · update channel applies a test bundle
    effects), render it to WAV, and the WAV passes loudness/silence checks. *(This exact class of task
    was proven end-to-end on Dec 3, 2026.)*
 2. **Make video**: cut a 30-sec captioned video from sample footage via the video MCP + FFmpeg chain.
-3. **Make an image + a build**: generate an image in ComfyUI and compile+run a hello-world game scene
-   in Godot.
-A unit whose AI can't do all three is not "THE BEST COMPUTER" — it's a parts pile, and it goes back to
+3. **Make an image**: generate an image in ComfyUI.
+4. **Make a build**: compile+run a hello-world game scene in Godot.
+A unit whose AI can't do all four is not "THE BEST COMPUTER" — it's a parts pile, and it goes back to
 the bench, not into a box. QA logs (incl. the rendered track) are saved to the unit record; the track
 ships on the machine as the buyer's first project file.
 
+## 4A. QA-GATE REHEARSAL — Dec 5–7, 2026, on pink (STEP ONE — the gating condition)
+
+*Adopted Dec 5, 2026 (council consensus: ChatGPT CONDITIONAL GO + Gemini YES-WITH-CONDITIONS +
+Muse). The rehearsal is the proof the whole Wave 1 offer stands on. Nothing is ordered for a
+buyer until this has been done once, cleanly, on a blank drive — and Unit 001 must pass the same
+gate on its own silicon before it ships (Units 002/003 don't commit before 001 passes).*
+
+| When | Step |
+|---|---|
+| **Dec 5–6** | Build the golden image from the catalog v2 software list (SOFTWARE.md, commit `1b43e86`): Windows side + Linux side + harness/MCP wiring, per §3. Versions pinned; auto-updates OFF in the image. |
+| **Dec 6** | Restore the golden image onto a **spare blank NVMe** — never wipe pink's working drives. |
+| **Dec 6–7** | Boot clean from the restored image. Run all **four unattended QA tasks** (§4): (1) build a DAW track, (2) cut a captioned video, (3) generate an image, (4) compile a game scene. |
+| **Dec 7** | Reboot and repeat the critical checks. Record the full run + a **timestamped QA log** — this recording/log is the public proof asset for the sales pages. |
+| **After** | **Golden image LOCKED**: versions pinned, auto-updates off. Any later change re-runs the gate before it ships in an image. |
+
+**Campaign consequence (CAMPAIGN.md):** if the rehearsal finds breakage, Wave 1 hardware dates
+move — the offer does not ship on an unproven image. A small slip is pre-disclosed and acceptable;
+a broken promise is not.
+
 ## 5. Sourcing & logistics
 
-Suppliers: two qualified per constrained part (PARTS.md) · parts ordered per wave after funds clear
-(Indiegogo all-or-nothing: goal must be met before any ordering) · US assembly (Michigan) · shipping
+Suppliers: two qualified per constrained part (PARTS.md) · **PROCUREMENT RULE (Dec 5, 2026):
+order-triggered ONLY — no parts are ordered until the buyer's funds have CLEARED (not merely been
+sent). No speculative inventory, ever.** · US assembly (Michigan) · shipping
 US-first (lower 48 included in perk price for hardware tiers; AK/HI/international at cost, stated in
 the campaign) · freight insurance + signature required on all hardware tiers.
 
@@ -139,6 +162,7 @@ APEX and flagship buyers doing their own upgrades inherit it.
 
 ## 7. Timeline hooks
 
-Prototype (Unit 001, flagship spec) built first from campaign funds earmarked in the goal — its photos
-replace the concept renders on the campaign page as an update (and on the site) the week it's built.
-Full date table: CAMPAIGN.md §Timeline.
+Prototype (Unit 001, flagship spec) built first, from the first cleared Wave 1 order — its photos
+replace the concept renders on the sales pages as an update the week it's built. **No Wave 1
+hardware order is committed until Unit 001's own silicon passes the §4 gate; Units 002/003 do not
+commit before 001 passes.** Full date table: CAMPAIGN.md §Timeline.
