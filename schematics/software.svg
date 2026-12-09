@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="820" viewBox="0 0 1200 820" font-family="Segoe UI, Arial, sans-serif">
+  <rect width="1200" height="820" fill="#0b0f14"/>
+  <text x="600" y="42" fill="#e8f4ff" font-size="26" font-weight="bold" text-anchor="middle">Software Schematic — The Layered Stack</text>
+  <text x="600" y="68" fill="#7fb2d9" font-size="14" text-anchor="middle">Read bottom-up: every layer is configured, tested, and owned by the buyer</text>
+
+  <!-- L6 user -->
+  <rect x="140" y="96" width="920" height="86" rx="10" fill="#3d2b12" stroke="#ffb347" stroke-width="2"/>
+  <text x="600" y="130" fill="#fff3e0" font-size="19" font-weight="bold" text-anchor="middle">LAYER 6 — THE BUYER</text>
+  <text x="600" y="156" fill="#ffd9a0" font-size="14" text-anchor="middle">Lessons curriculum · Owner's Field Guide · your projects, your files, your machine</text>
+
+  <!-- L5 harness -->
+  <rect x="140" y="206" width="920" height="100" rx="10" fill="#14301f" stroke="#4ade80" stroke-width="2"/>
+  <text x="600" y="240" fill="#eafff2" font-size="19" font-weight="bold" text-anchor="middle">LAYER 5 — AI HARNESS (TormentNexus-based)</text>
+  <text x="600" y="266" fill="#a7f3c9" font-size="14" text-anchor="middle">Frontier API models (buyer's keys) and/or local models · session logs stay on the machine</text>
+  <text x="600" y="288" fill="#a7f3c9" font-size="14" text-anchor="middle">Safety rules baked in: destructive actions ask first · projects land in buyer folders</text>
+
+  <!-- L4 MCP -->
+  <rect x="140" y="330" width="920" height="110" rx="10" fill="#2d2140" stroke="#b18cff" stroke-width="2"/>
+  <text x="600" y="362" fill="#f3eaff" font-size="19" font-weight="bold" text-anchor="middle">LAYER 4 — MCP CONTROL LAYER</text>
+  <text x="600" y="388" fill="#d6bcff" font-size="14" text-anchor="middle">superdawmcp (DAWs) · video pipeline · ComfyUI image gen · filesystem/Git · browser · shell/build · calendar/mail (opt-in)</text>
+  <text x="600" y="412" fill="#d6bcff" font-size="14" text-anchor="middle">This is the layer that turns "an AI that talks" into "an AI that operates the studio"</text>
+
+  <!-- L3 suite -->
+  <rect x="140" y="464" width="920" height="110" rx="10" fill="#12283d" stroke="#37b6ff" stroke-width="2"/>
+  <text x="600" y="496" fill="#e8f4ff" font-size="19" font-weight="bold" text-anchor="middle">LAYER 3 — THE SUITE, PATCHED</text>
+  <text x="600" y="522" fill="#9fd0ff" font-size="14" text-anchor="middle">Ableton · REAPER · Ardour · Resolve · Kdenlive · Blender · Godot · VS Code · ComfyUI · LibreOffice …</text>
+  <text x="600" y="546" fill="#9fd0ff" font-size="14" text-anchor="middle">Our public patch tree applied: MCP gaps closed, presets in, telemetry off, one project-folder convention</text>
+
+  <!-- L2 OS -->
+  <rect x="140" y="598" width="920" height="86" rx="10" fill="#101820" stroke="#5a6b7d" stroke-width="2"/>
+  <text x="600" y="632" fill="#e8f4ff" font-size="19" font-weight="bold" text-anchor="middle">LAYER 2 — DUAL OS</text>
+  <text x="600" y="658" fill="#cfe3f5" font-size="14" text-anchor="middle">Windows 11 Pro (tamed) for the creative industry · BestOS Linux for the AI runtime · shared project pool</text>
+
+  <!-- L1 hardware -->
+  <rect x="140" y="708" width="920" height="76" rx="10" fill="#101820" stroke="#5a6b7d"/>
+  <text x="600" y="740" fill="#e8f4ff" font-size="17" font-weight="bold" text-anchor="middle">LAYER 1 — HARDWARE (PARTS.md BOM)</text>
+  <text x="600" y="764" fill="#cfe3f5" font-size="13" text-anchor="middle">9985WX · 256GB ECC · RTX 5090 · 16TB flash · RME audio · modular, upgradeable</text>
+
+  <g stroke="#7fb2d9" stroke-width="2">
+    <line x1="600" y1="182" x2="600" y2="206"/><line x1="600" y1="306" x2="600" y2="330"/>
+    <line x1="600" y1="440" x2="600" y2="464"/><line x1="600" y1="574" x2="600" y2="598"/>
+    <line x1="600" y1="684" x2="600" y2="708"/>
+  </g>
+</svg>

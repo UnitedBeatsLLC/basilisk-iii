@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="560" viewBox="0 0 1200 560" font-family="Segoe UI, Arial, sans-serif">
+  <rect width="1200" height="560" fill="#0b0f14"/>
+  <text x="600" y="42" fill="#e8f4ff" font-size="26" font-weight="bold" text-anchor="middle">Build &amp; Delivery Pipeline — Pledge to Lessons</text>
+  <text x="600" y="68" fill="#7fb2d9" font-size="14" text-anchor="middle">Every step logged to the unit record · capacity-honest waves · no step skipped to save time</text>
+
+  <g font-size="15" font-weight="bold" fill="#e8f4ff" text-anchor="middle">
+    <rect x="30"  y="120" width="200" height="90" rx="10" fill="#12283d" stroke="#37b6ff" stroke-width="2"/>
+    <text x="130" y="158">1 · PLEDGE</text>
+    <text x="130" y="184" font-size="12" font-weight="normal" fill="#9fd0ff">Indiegogo perk + survey</text>
+
+    <rect x="270" y="120" width="200" height="90" rx="10" fill="#12283d" stroke="#37b6ff"/>
+    <text x="370" y="158">2 · PARTS</text>
+    <text x="370" y="184" font-size="12" font-weight="normal" fill="#9fd0ff">cap rules · serials logged</text>
+
+    <rect x="510" y="120" width="200" height="90" rx="10" fill="#12283d" stroke="#37b6ff"/>
+    <text x="610" y="158">3 · ASSEMBLY</text>
+    <text x="610" y="184" font-size="12" font-weight="normal" fill="#9fd0ff">photo checklist · BIOS file</text>
+
+    <rect x="750" y="120" width="200" height="90" rx="10" fill="#12283d" stroke="#37b6ff"/>
+    <text x="850" y="158">4 · IMAGING</text>
+    <text x="850" y="184" font-size="12" font-weight="normal" fill="#9fd0ff">unattended installs · Ansible</text>
+
+    <rect x="990" y="120" width="180" height="90" rx="10" fill="#12283d" stroke="#37b6ff"/>
+    <text x="1080" y="158">5 · CONFIG</text>
+    <text x="1080" y="184" font-size="12" font-weight="normal" fill="#9fd0ff">licenses → buyer</text>
+  </g>
+  <g stroke="#37b6ff" stroke-width="3">
+    <line x1="230" y1="165" x2="270" y2="165"/><line x1="470" y1="165" x2="510" y2="165"/>
+    <line x1="710" y1="165" x2="750" y2="165"/><line x1="950" y1="165" x2="990" y2="165"/>
+    <line x1="1080" y1="210" x2="1080" y2="290"/>
+  </g>
+
+  <!-- QA gate -->
+  <rect x="510" y="290" width="660" height="120" rx="10" fill="#3d1212" stroke="#ff6b6b" stroke-width="2"/>
+  <text x="840" y="326" fill="#ffe8e8" font-size="18" font-weight="bold" text-anchor="middle">6 · QA GATE — fail = back to bench, never into a box</text>
+  <text x="840" y="352" fill="#ffb3b3" font-size="13" text-anchor="middle">Burn-in + thermals + audio loopback + software probes, then THE AI ACCEPTANCE TEST:</text>
+  <text x="840" y="374" fill="#ffb3b3" font-size="13" text-anchor="middle">AI builds &amp; renders a DAW track · cuts a captioned video · generates an image + compiles a game scene</text>
+  <text x="840" y="396" fill="#ffb3b3" font-size="13" text-anchor="middle">Signed QA sheet + QA track ships on the machine as the buyer's first project file</text>
+  <line x1="990" y1="350" x2="1080" y2="350" stroke="#ff6b6b" stroke-width="0"/>
+
+  <rect x="30" y="290" width="200" height="90" rx="10" fill="#14301f" stroke="#4ade80" stroke-width="2"/>
+  <text x="130" y="328" fill="#eafff2" font-size="15" font-weight="bold" text-anchor="middle">7 · SHIP</text>
+  <text x="130" y="354" font-size="12" fill="#a7f3c9" text-anchor="middle">insured · signature · recovery USB</text>
+  <rect x="270" y="290" width="200" height="90" rx="10" fill="#14301f" stroke="#4ade80" stroke-width="2"/>
+  <text x="370" y="328" fill="#eafff2" font-size="15" font-weight="bold" text-anchor="middle">8 · LESSONS</text>
+  <text x="370" y="354" font-size="12" fill="#a7f3c9" text-anchor="middle">first session ≤ 7 days after delivery</text>
+  <g stroke="#4ade80" stroke-width="3">
+    <line x1="510" y1="350" x2="470" y2="350"/><line x1="270" y1="335" x2="230" y2="335"/>
+  </g>
+
+  <rect x="30" y="440" width="1140" height="80" rx="10" fill="#101820" stroke="#3a4a5a"/>
+  <text x="600" y="472" fill="#e8f4ff" font-size="15" font-weight="bold" text-anchor="middle">Ongoing: Environment subscription — monthly signed patch/image drops, MCP catalog updates, rollback-safe</text>
+  <text x="600" y="498" fill="#9fd0ff" font-size="13" text-anchor="middle">Wave discipline: 4–6 flagship-class units per month per bench. Demand beyond caps books later waves — dates move, corners don't.</text>
+</svg>

@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="760" viewBox="0 0 1200 760" font-family="Segoe UI, Arial, sans-serif">
+  <rect width="1200" height="760" fill="#0b0f14"/>
+  <text x="600" y="42" fill="#e8f4ff" font-size="26" font-weight="bold" text-anchor="middle">THE BEST COMPUTER — Hardware Schematic (Flagship)</text>
+  <text x="600" y="68" fill="#7fb2d9" font-size="14" text-anchor="middle">ASUS Pro WS WRX90E-SAGE SE · 128 PCIe 5.0 lanes · AX1600i 1600W Titanium</text>
+
+  <!-- CPU -->
+  <rect x="430" y="100" width="340" height="90" rx="10" fill="#12283d" stroke="#37b6ff" stroke-width="2"/>
+  <text x="600" y="138" fill="#e8f4ff" font-size="19" font-weight="bold" text-anchor="middle">Threadripper PRO 9985WX</text>
+  <text x="600" y="164" fill="#9fd0ff" font-size="14" text-anchor="middle">64 cores / 128 threads · Zen 5 · 350W · sTR5</text>
+
+  <!-- RAM -->
+  <rect x="60" y="100" width="300" height="90" rx="10" fill="#12283d" stroke="#37b6ff"/>
+  <text x="210" y="132" fill="#e8f4ff" font-size="16" font-weight="bold" text-anchor="middle">256GB DDR5 ECC RDIMM</text>
+  <text x="210" y="156" fill="#9fd0ff" font-size="13" text-anchor="middle">8×32GB 5600 · 8-channel</text>
+  <text x="210" y="176" fill="#9fd0ff" font-size="13" text-anchor="middle">upgrade path → 512GB / 1TB-class</text>
+  <line x1="360" y1="145" x2="430" y2="145" stroke="#37b6ff" stroke-width="2"/>
+
+  <!-- Cooling -->
+  <rect x="840" y="100" width="300" height="90" rx="10" fill="#12283d" stroke="#37b6ff"/>
+  <text x="990" y="132" fill="#e8f4ff" font-size="16" font-weight="bold" text-anchor="middle">Cooling: 420mm AIO</text>
+  <text x="990" y="156" fill="#9fd0ff" font-size="13" text-anchor="middle">sTR5 cold plate · Noctua fans</text>
+  <text x="990" y="176" fill="#9fd0ff" font-size="13" text-anchor="middle">studio-quiet fan curves (BIOS file)</text>
+  <line x1="770" y1="145" x2="840" y2="145" stroke="#37b6ff" stroke-width="2"/>
+
+  <!-- GPU -->
+  <rect x="60" y="270" width="480" height="100" rx="10" fill="#14301f" stroke="#4ade80" stroke-width="2"/>
+  <text x="300" y="306" fill="#eafff2" font-size="18" font-weight="bold" text-anchor="middle">RTX 5090 GAMING OC 32GB GDDR7</text>
+  <text x="300" y="332" fill="#a7f3c9" font-size="13" text-anchor="middle">PCIe 5.0 x16 (slot 1) · CUDA / local AI inference · 3× DP + HDMI → monitors</text>
+  <text x="300" y="354" fill="#a7f3c9" font-size="13" text-anchor="middle">12V-2x6 power from AX1600i · headroom: 2nd GPU slot kept open</text>
+  <line x1="480" y1="190" x2="330" y2="270" stroke="#4ade80" stroke-width="2"/>
+
+  <!-- NVMe -->
+  <rect x="660" y="270" width="480" height="100" rx="10" fill="#2d2140" stroke="#b18cff" stroke-width="2"/>
+  <text x="900" y="300" fill="#f3eaff" font-size="17" font-weight="bold" text-anchor="middle">Storage — 16TB Flash</text>
+  <text x="900" y="324" fill="#d6bcff" font-size="13" text-anchor="middle">2× Samsung 9100 PRO 4TB Gen5 (x4 each) — OS/apps · projects/models</text>
+  <text x="900" y="346" fill="#d6bcff" font-size="13" text-anchor="middle">1× WD SN850X 8TB Gen4 (x4) — media / samples / archive</text>
+  <line x1="720" y1="190" x2="870" y2="270" stroke="#b18cff" stroke-width="2"/>
+
+  <!-- PCIe lane note -->
+  <rect x="60" y="400" width="1080" height="46" rx="8" fill="#101820" stroke="#3a4a5a"/>
+  <text x="600" y="429" fill="#cfe3f5" font-size="14" text-anchor="middle">PCIe 5.0 lane budget (128 total): GPU x16 · NVMe 3× x4 · dual 10GbE onboard · 4 full x16 slots remain open for capture / DSP / 2nd GPU</text>
+
+  <!-- Audio path -->
+  <rect x="60" y="480" width="1080" height="120" rx="10" fill="#33240d" stroke="#ffb347" stroke-width="2"/>
+  <text x="600" y="512" fill="#fff3e0" font-size="17" font-weight="bold" text-anchor="middle">Audio Signal Path (the studio chain)</text>
+  <text x="600" y="540" fill="#ffd9a0" font-size="14" text-anchor="middle">Mic / instruments → RME Babyface Pro FS (USB, reference converters) → ASIO → Ableton / REAPER / Ardour</text>
+  <text x="600" y="564" fill="#ffd9a0" font-size="14" text-anchor="middle">DAW → RME outputs → monitors / headphones · MIDI: Push-class controller → USB → DAW</text>
+  <text x="600" y="588" fill="#ffd9a0" font-size="14" text-anchor="middle">superdawmcp drives the DAW over the local control layer — audio never leaves the RME chain</text>
+
+  <!-- Case/airflow -->
+  <rect x="60" y="630" width="1080" height="80" rx="10" fill="#101820" stroke="#3a4a5a"/>
+  <text x="600" y="662" fill="#e8f4ff" font-size="15" font-weight="bold" text-anchor="middle">Case: Fractal Define 7 XL TG — front intake → top 420mm exhaust · sound-damped panels · glass side</text>
+  <text x="600" y="688" fill="#9fd0ff" font-size="13" text-anchor="middle">PSU: Corsair AX1600i 1600W Titanium — CPU 350W + GPU 575W class + full headroom, fanless at idle load</text>
+</svg>
