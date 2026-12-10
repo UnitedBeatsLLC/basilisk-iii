@@ -89,6 +89,36 @@ gate on its own silicon before it ships (Units 002/003 don't commit before 001 p
 move — the offer does not ship on an unproven image. A small slip is pre-disclosed and acceptable;
 a broken promise is not.
 
+### 4A.1 QA acceptance protocol — FROZEN 2026-12-10 (execute exactly; no improvisation on the gate)
+
+*Frozen per multi-model consensus (Gemini + ChatGPT + Muse) before anyone touches pink's hardware.
+Edit this block only by re-opening the gate deliberately and re-freezing.*
+
+**Target device rules (hard):**
+1. Restore only to a **spare blank NVMe**. Never wipe or re-image pink's working drives. If the spare is not present and confirmed blank, **stop** — do not proceed on any other disk.
+2. Record the spare's model + serial into the QA log header before imaging.
+
+**Artifact-validity checks (must pass BEFORE the four tasks):**
+1. Image hash recorded (golden image file checksum) and matches the build manifest.
+2. Catalog v2 marker present (`SOFTWARE.md` @ `1b43e86` counts: 250 programs / 28 categories / 103 plugins / 18 model sets / 28 MCP servers).
+3. Versions pinned in the image; auto-updates **OFF**.
+4. Harness/MCP wiring smoke-check: one trivial tool call returns success on the restored boot.
+
+**Four unattended tasks (§4 AI acceptance test) — each must pass on its own:**
+1. **DAW track** via superdawmcp — 32-bar track, instruments loaded, effects, render WAV, WAV passes loudness/silence checks. Save the WAV to the unit record (ships as the buyer's first project file).
+2. **Captioned video** — 30s cut from sample footage via video MCP + FFmpeg chain.
+3. **Image** — ComfyUI generation completes.
+4. **Game scene** — Godot hello-world scene compiles and runs.
+
+**Reboot gate:** after all four pass, reboot and re-run the critical checks (harness smoke + at least task 1 and task 3). A pass that does not survive reboot is a fail.
+
+**Deliverables (the proof asset):**
+- Full-run screen recording (real footage, no CGI).
+- Timestamped QA log: image hash, spare serial, per-task pass/fail + duration + artifacts, reboot re-check, environment (driver/OS/harness versions).
+- Explicit `GOLDEN IMAGE LOCKED` line with the image hash + date, or an explicit failure report with what broke.
+
+**Pass rule:** every check green, or the unit is not "THE BEST COMPUTER" and goes back to the bench. A documented failure is worth more than an unpublished pass.
+
 ## 5. Sourcing & logistics
 
 Suppliers: two qualified per constrained part (PARTS.md) · **PROCUREMENT RULE (Dec 5, 2026):

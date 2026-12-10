@@ -1,0 +1,43 @@
+# CHANGELOG.md
+
+Format: newest first. Version string comes from `VERSION.md`.
+
+## 0.9.1 — 2026-12-10 — wave1-honest-copy
+### Changed
+- **CAMPAIGN fallback language applied to all 6 live surfaces** (unitedbeats.org/.site/.online `/basilisk_iii/`, robertpelloni.com `/basilisk_iii/` + `/shop/`, WP post 44961). Christmas / "funded by Dec 10 / pre-Christmas" language removed. New copy: "Wave 1: 3 build slots, built to order. Estimated delivery 3-4 weeks from deposit; every unit passes the QA gate before shipment."
+- Residue cleaned: `$50k machine is the halo` → `$40,000 flagship is the reference build`; `how a pledge becomes a shipped machine` → `how an order becomes a shipped machine`.
+- BUILD.md §4A.1 **QA acceptance protocol frozen** (artifact-validity checks + four tasks + reboot gate + deliverables) before any hardware work.
+
+### Verified
+- Joke slogan absent on all public surfaces.
+- Residual scan clean (`funded by Dec 10`, `pre-Christmas`, `50k machine`, `pledge becomes` = 0 hits live).
+- Backups: `index.html.bak-pre-fallback-20261210-233910` on each static path; WP content backup on box.
+
+## 0.9.0 — 2026-12-10 — wave1-live-preproof
+### Fixed
+- basilisk-iii submodule object store was corrupt since ~Dec 8 (missing parent `f5c66dc`, trees, blobs incl. transcript + CAMPAIGN/PARTS). Re-grafted objects from a clean clone; `main` fast-forwarded to `origin/main` `528c524`; renders restored. Submodule gitlink repaired after an accidental deletion during the same pass.
+- Leftover `good` remote (temp clone path from the repair) removed from the submodule config.
+
+### Added
+- Governance doc set bootstrapped for autonomous-loop operation: `VERSION.md`, `VISION.md`, `ROADMAP.md`, `TODO.md`, `DEPLOY.md`, `HANDOFF.md`, `IDEAS.md`, `CHANGELOG.md`, `MEMORY.md`.
+
+### Known gaps (not fixed — need Robert or hardware)
+- QA-gate rehearsal **not run**. Confirmed via Muse sidechat Dec 10: no log exists anywhere. Gating condition unmet.
+- Live pages still carry pre-Christmas target language while the proof asset is missing (CAMPAIGN.md fallback not yet applied).
+- Google Merchant Center upload, PCPartPicker save, payment wire/ACH playbook, launch posts, watch-rig HDMI verify.
+
+## 0.8.0 — 2026-12-08 — brand-v1 (not tagged in git; noted from ops)
+### Changed
+- Brand Standard v1 deployed live on all five sales pages + WP page (Inter/Manrope/IBM Plex Mono, NO LOCK-IN // FIRE-US GUARANTEE under 8 CTAs). Backups on Hetzner box.
+
+## 0.7.0 — 2026-12-05 — `528c524` web bundle + replan adoption
+### Changed
+- Council replan adopted (REPLAN-2026-12-05.md): APEX repriced $49,999 → $57,999 and moved to inquiry-only; Studio / TOTWK out of Wave 1; Indiegogo decoupled; order-triggered procurement; honest Christmas language (target, not guarantee).
+- Deposit terms FINAL (Robert): 50% to start, balance before shipment, non-refundable once parts ordering begins.
+- WEBSITE.md LIVE STATE: retheme, WP page 44961, Stripe checkout links, Google Shopping feed + setup guide.
+
+## 0.6.0 — catalog v2 (`1b43e86`)
+- SOFTWARE.md expanded to catalog v2: 250 curated programs + 103-plugin library, honest license classes, AI-wiring column.
+
+## 0.5.0 — founding package (`f5c66dc`, `c201cbe`)
+- Design package: founding transcript, DESIGN.md, PARTS.md, SCHEMATICS.md, CAMPAIGN.md, BUILD.md, renders.
