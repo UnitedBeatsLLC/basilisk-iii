@@ -21,6 +21,7 @@ These are deliberately aggressive / creative. None of this is authorized work â€
 ## Process
 11. **Dual-agent QA is the default.** Every surface gets Edge CDP + Muse internal-browser sweep; discrepancies (CORS, SameSite, localhost leaks) are defects, not noise.
 12. **Consensus before pivots.** Major architectural calls get Gemini + ChatGPT + Muse blunt critique first (common-sense pragmatism over rubber-stamping). Log dissent; execute consensus.
+13. **Checkout-copy CDP sweep as a standing check.** Payment-link descriptions are buyer-facing money copy and drift silently (the flagship deposit still carries a pre-Christmas line while the sales pages are clean). Add a tiny CDP pass that dumps `innerText` of each `buy.stripe.com` link into the QA log alongside the static-page residue scan. Cheap, catches honesty gaps on the actual money surface.
 
 ## Rejected (so we don't re-litigate)
 - Indiegogo Dec 10 hardware launch â€” decoupled Dec 5.

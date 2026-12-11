@@ -3,40 +3,45 @@
 Updated each time the autonomous loop pass concludes or context is tight.
 
 ## Last pass
-- **When:** 2026-12-10 (loop job `4b024fe9`, first tick — `/loop 29m` rounded to `*/30 * * * *`).
+- **When:** 2026-12-11 (loop job `4b024fe9`, pass 2 — `/loop 29m` rounded to `*/30 * * * *`).
 - **Who:** Bobbi (MiMo Desktop session `ses_ffe5d9f0f599bffe5PMlbIIEwQ`).
-- **Repo:** committing `0.9.1` (wave1-honest-copy). Submodule gitlink repaired earlier this session.
+- **Repo:** committing `0.9.2` (wave1-sales-polish).
 
-## What this pass actually shipped
-1. Governance docs bootstrapped (VERSION/VISION/ROADMAP/TODO/DEPLOY/HANDOFF/IDEAS/CHANGELOG/MEMORY).
-2. Multi-model consensus pulled from Muse sidechat `607deed8` (Gemini + ChatGPT + Muse synthesis).
-3. **CAMPAIGN fallback language live on all 6 surfaces** — Christmas wording out, "built to order · est. 3–4 weeks from deposit · every unit passes the QA gate" in. Residue cleaned (`$50k halo`, `pledge becomes`). Verified from both the Hetzner box and pink. Backups at `index.html.bak-pre-fallback-20261210-233910` on each static path + WP content backup.
-4. **BUILD.md §4A.1 QA acceptance protocol FROZEN** — artifact-validity checks, four tasks, reboot gate, deliverables. Ready to execute as written.
-5. Live-page QA scan: joke slogan absent; anchors intact; Stripe links 200; prices consistent ($40k / $57,999 / $999 / $1,499); `United Beats LLC` + `NO LOCK-IN` present. GitHub repo link is public (git ls-remote works; raw HTTPS from PowerShell UA gets dropped — not a buyer-facing break).
-6. Ops helpers copied to `scripts/` (hetzner backup/apply/verify, WP update, CDP muse post).
+## What pass 2 shipped
+1. **Price-figure spacing fix** on all 5 static pages. Diagnosis: HTML source already had the spaces; the `b3-brand-v1` mono-wrapper + IBM Plex Mono made `$40,000` look like `a$40,000computer`. Fix is CSS `b3-price-space-2026-12-10` (`.mono{padding-inline:.1em}`) + JS mono-wrapper `padding: 0 .12em`. **Do not "add spaces" to the HTML** — that double-spaces after the JS split. Backups `index.html.bak-pre-pricespace-20261211-093846`.
+2. **Hero preload** (`b3-hero-preload-2026-12-10`) on all 5 pages: `assets/hero.png` + `fetchpriority=high`.
+3. **CDP visual verify** on unitedbeats.org + unitedbeats.site: preload present, `.mono` padding-inline 1.44–2.04px, nav `APEX $57,999`, `.tearly` `Early Bird $999`.
+4. **WP 44961 re-checked** via `wp post get` — already clean (delivery wording, complete `BEGINS`, mono prices, no Christmas). Muse's pass-2 WP complaints were **stale**. Do not re-edit.
+5. **Stripe buyer copy read via CDP** (checkout is a client-rendered SPA; curl returns a 667KB shell). Env EB + Env $1,499 clean. **Flagship DEPOSIT still has** `funded by Dec 10 target pre-Christmas US delivery`. Two Stripe accounts: Hetzner keys = HyperNexus (`51TxqfgPIS…`, does not own the BASILISK links). BASILISK links live on Robert's personal **United Beats** account. No UB key on pink / Hetzner / repo / `~/.stripe`. **Description edit is Robert-only** — exact old/new text + Dashboard path in `PAYMENT-OPS.md`.
+6. `PAYMENT-OPS.md` written: deposit-vs-COGS math (deposit $20k vs COGS $28,065 = −$8,065), wire/ACH template, parts-PO operating rule (received ≥ COGS).
 
-## Non-obvious discoveries
-- Deployed page roots are **not** `~/workspace/ts-spaces/...` (that path is gone on the box). Real roots:
+## Non-obvious discoveries (cumulative)
+- Deploy roots on Hetzner:
   - `/var/www/unitedbeats/basilisk_iii/index.html` (unitedbeats.org)
-  - `/var/www/unitedbeats.site/basilisk_iii/index.html` (unitedbeats.site)
-  - `/var/www/unitedbeats.online/basilisk_iii/index.html` (unitedbeats.online)
+  - `/var/www/unitedbeats.site/basilisk_iii/index.html`
+  - `/var/www/unitedbeats.online/basilisk_iii/index.html`
   - `/srv/www/robertpelloni.com/basilisk_iii/index.html` + `.../shop/index.html`
-  - WP post 44961 lives in `/srv/www/robertpelloni.com` (`wp-cli` at `/usr/local/bin/wp`)
-- WEBSITE.md's Hetzner path needs a correction in a later pass.
-- SSH: `hetzner` host (5.161.250.43) works with the default id_ed25519. Beware PowerShell `$` interpolation when sending bash scripts — use a script file + scp.
-- Mirror domains are `unitedbeats.site` / `unitedbeats.online` (not `site.unitedbeats.org`).
+  - WP post 44961 in `/srv/www/robertpelloni.com` (`wp-cli` = `/usr/local/bin/wp --path=/srv/www/robertpelloni.com --allow-root`; `--field=content` works, `--field=post_content` is empty).
+- Mirrors: `unitedbeats.site` / `unitedbeats.online` (NOT `site.unitedbeats.org`).
+- Stripe checkout pages are **client-rendered**. Always read buyer copy via Edge CDP eval of `document.body.innerText`. Never trust curl.
+- `cdp.mjs` usage is `<url-substring> eval|eval-file|bring`. It does **not** create tabs. Create audit tabs via `http://127.0.0.1:9222/json/new?<url>` (PUT). Match by tab-id prefix. Never touch user tabs (other lanes are open).
+- `cdp.mjs` eval-file: wrap in IIFE — top-level `const` re-declares fail with `SyntaxError`.
+- Git trap: `basilisk-iii/.git` is a 37-byte gitfile (`gitdir: ../.git/modules/basilisk-iii`). If deleted, `git status` silently falls through to parent `workspace.git`. Restore immediately.
+- SSH: `hetzner` (5.161.250.43) with default `id_ed25519`. PowerShell mangles `$` in SSH one-liners — scp a bash/python script.
+- Spare NVMe: **all 10 disks on pink are live NTFS**. §4A.1 rehearsal is hard-blocked.
 
 ## Resumption checklist (next tick)
-1. Read `TODO.md`. P0 = **run the frozen §4A.1 rehearsal** on a confirmed blank spare NVMe (the only BASILISK work that matters until the log exists). Then Stripe E2E + deposit-vs-COGS math + wire/ACH terms.
-2. Poll Muse sidechat once for anything new; do not re-ask the consensus questions already answered.
-3. If Robert is present and a spare NVMe is confirmed, start the rehearsal. If the spare is not confirmed blank, stop and ask — do not improvise targets.
-4. Tier 2 slice: fix WEBSITE.md Hetzner path; consider README/DESIGN status-line refresh (commit only if asked).
-5. Tier 3 keep-warm: one small item from IDEAS.md (do not implement customer-facing pivots).
+1. Read `TODO.md`. P0 = (a) blank spare NVMe still required for §4A.1 rehearsal; (b) Robert edits the flagship DEPOSIT Stripe description (text is in `PAYMENT-OPS.md`); (c) Robert confirms the received≥COGS parts-PO rule.
+2. Poll Muse sidechat `607deed8` once for anything new; do not re-ask already-answered consensus questions.
+3. If Robert confirms a blank spare NVMe, start the frozen §4A.1 rehearsal. Never image a working drive.
+4. Tier 2: README/DESIGN status-line refresh (commit only if asked); wire/ACH invoice template.
+5. Tier 3 keep-warm: one small `IDEAS.md` item (no customer-facing pivots).
 
 ## Blockers requiring Robert
-- Confirm spare blank NVMe present + acceptable to image (the rehearsal target).
-- Google Merchant Center, PCPartPicker login, wire/ACH details, watch-rig HDMI + flags, Bobbi Page post, launch-post go (after proof).
-- Optional: go/no-go on a proof-video outreach list (consensus ranked 5 qualified prospects Dec 11–12).
+- **Blank spare NVMe** (or name a drive he accepts losing) — only path to the QA rehearsal.
+- **Stripe Dashboard edit** of flagship DEPOSIT description (paste-ready text in `PAYMENT-OPS.md`).
+- **Confirm parts-PO rule** (received ≥ COGS) or override.
+- Google Merchant Center, PCPartPicker login, wire/ACH bank fields, watch-rig HDMI + flags + retention, Bobbi Page post, launch-post go (after proof).
 
 ## Orphaned project processes
 None. (Kill only by PID; never default Edge or user browser tabs.)

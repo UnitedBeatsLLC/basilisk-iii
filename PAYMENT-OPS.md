@@ -1,0 +1,96 @@
+# PAYMENT-OPS.md — purchase-to-fulfillment chain (direct sales)
+
+*Created 2026-12-10 loop pass 2. Bank details are Robert-only; this file holds the math, the rules, and the paste-ready wire/ACH paragraph with placeholders.*
+
+## Cash math — deposit vs COGS (the number that matters)
+
+### Flagship ($40,000)
+| Line | Amount |
+|---|---|
+| Landed COGS per unit (PARTS.md) | **$28,065** |
+| Published deposit (50%) | **$20,000** |
+| **Gap: deposit − COGS** | **−$8,065** (deposit does **not** cover parts) |
+| Balance due before shipment | $20,000 |
+| Stripe card fee on $20,000 deposit (2.9% + $0.30) | ≈ $580 |
+| Stripe card fee on $20,000 balance if card | ≈ $580 |
+| Wire/ACH on balance (recommended) | ~$0–25 |
+| Contribution if both halves card | ≈ $40,000 − $28,065 − $1,160 ≈ **$10,775** before assembly/lessons labor |
+| Contribution if deposit card + balance wire | ≈ $40,000 − $28,065 − $580 ≈ **$11,355** |
+
+### APEX ($57,999, inquiry/wire only)
+| Line | Amount |
+|---|---|
+| Landed COGS (PARTS.md) | **$37,616** |
+| Implied 50% if we ever take a deposit | $28,999.50 — still below COGS by $8,616.50 |
+| Recommendation | **No card path.** Wire/ACH quote only; collect **100% before parts PO**, or 70% start / 30% before shipment with a written PO hold. |
+
+### Environment (image-only)
+COGS is delivery/labour, not parts. $999 / $1,499 is nearly pure contribution. Card path is correct.
+
+## The structural risk (P0 — do not paper over)
+
+Published terms (FINAL, Robert approved Dec 5): *"50% deposit to start, balance due before shipment; deposit non-refundable once parts ordering begins."*
+Procurement rule (Dec 5): *"order-triggered ONLY — no parts are ordered until the buyer's funds have CLEARED."*
+
+Together these literally allow a parts PO on a cleared $20,000 deposit that is **$8,065 short of landed COGS**. For 3 slots that is a ~$24k working-capital float if all three come in at once, plus assembly/lessons labor.
+
+**Operating rule this file adopts until Robert rules otherwise (and worth codifying into Terms):**
+1. A cleared **deposit** starts: slot reservation, imaging work, parts *sourcing quotes* locked, build sheet opened.
+2. A parts **purchase order** is issued only when **received funds ≥ that unit's landed COGS** (flagship $28,065 / APEX $37,616). That is: deposit + a partial balance draw, or full payment.
+3. Non-refundable clock starts at the parts PO, matching the existing wording — it already says "once parts ordering begins".
+4. Never count unsettled (sent-but-not-cleared) payments as capital.
+
+This keeps the published "deposit to start" promise true (work starts) while not buying parts with money we don't have.
+
+## Wire / ACH paragraph (paste-ready — fill the bracketed fields)
+
+> **Flagship & APEX — wire or ACH preferred.** Card is available for the Flagship deposit; balance by wire/ACH avoids processing fees and is required for APEX quotes.
+> - Account holder: **United Beats LLC**
+> - Bank: `[Robert fills]`
+> - Routing (ACH): `[Robert fills]`
+> - Account (last 4 only on invoices): `[Robert fills]`
+> - SWIFT/BIC (international): `[Robert fills or N/A]`
+> - Reference: `BASILISK-FLAGSHIP-001` (or your quote number)
+> Email the confirmation to `[inbox]` the same day. A slot is held when funds **clear**, not when they are sent. We will confirm clearance and your build-window date in writing.
+
+## Stripe Payment Links (live — do not re-create)
+| SKU | Amount | Link | Use |
+|---|---|---|---|
+| Environment Early Bird | $999 | https://buy.stripe.com/9B628r2WafXE71oh1F4800b | Card OK |
+| Environment | $1,499 | https://buy.stripe.com/4gMbJ18gufXE5Xk12H48009 | Card OK |
+| Flagship DEPOSIT (50%) | $20,000 | https://buy.stripe.com/bJedR9fIWfXE0D06n14800a | Card OK; balance via wire/ACH |
+
+APEX: **no checkout item.** Inquiry → quote → wire/ACH.
+
+### Description audit (CDP, 2026-12-11)
+Checkout pages are a client-rendered SPA — always read buyer copy via Edge CDP (`document.body.innerText`), never curl. Status:
+- Env Early Bird — **CLEAN** (`Digital delivery. Early Bird price.`)
+- Env $1,499 — **CLEAN** (`Digital delivery.`)
+- Flagship DEPOSIT — **STILL HAS Christmas residue** (see Robert-only edit below)
+
+### Robert-only: flagship DEPOSIT description swap
+The BASILISK payment links live on Robert's personal **United Beats** Stripe account. The only `sk_live_`/`rk_live_` keys found on pink / Hetzner / this repo belong to the **HyperNexus** account (`51TxqfgPIS…`) and do **not** own these links. No United Beats API key exists in the workspace, `~/.stripe`, or the repo. **Do not put any key value into this file, MEMORY, or chat.**
+
+**Where:** Stripe Dashboard → Payment Links → flagship DEPOSIT link → edit **Description**. This is a text edit on an existing link — it does **not** create or modify a charge.
+
+**OLD (current — honesty gap):**
+> …Parts are ordered only when funds clear; orders funded by Dec 10 target pre-Christmas US delivery (target, not a guarantee). Every unit must pass the BASILISK III AI acceptance QA gate before it ships.
+
+**NEW (paste-ready, matches the live sales pages):**
+> DEPOSIT ONLY toward a BASILISK III Flagship computer (total price $40,000). This payment is the 50% deposit ($20,000) to start your build. Balance of $20,000 is due before shipment. Deposit is non-refundable once parts ordering begins. Parts are ordered only when funds clear. Wave 1: 3 build slots, built to order. Estimated delivery 3-4 weeks from deposit; every unit passes the QA gate before shipment.
+
+After the swap, re-read the link via CDP and confirm `pre-Christmas` is gone.
+
+## Checklist
+- [ ] Robert fills bank fields above (or nukes this section and uses an invoice PDF)
+- [ ] Robert confirms the operating rule on parts POs (received ≥ COGS) or overrides it
+- [ ] **Robert edits the flagship DEPOSIT Stripe description** (exact text above) — last Christmas-residue surface on a money page
+- [ ] E2E Stripe journey tested with a $0/low-amount test product or a live deposit he accepts (we do **not** fire real $20k charges unattended)
+- [ ] Invoice template for Flagship/APEX balance (wire instructions + build-window date)
+- [ ] Bookkeeping: deposit = deferred revenue until ship; do not treat as income early
+
+## Don'ts
+- Don't count unsettled payments as capital.
+- Don't put full account numbers in chat, commits, or public pages.
+- Don't order parts on uncleared funds.
+- Don't add a card checkout for APEX in Wave 1.

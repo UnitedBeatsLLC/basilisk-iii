@@ -19,10 +19,15 @@ All renders labelled as concept renders wherever used.*
   `b3-retheme-2026-12-05`. The software section now carries catalog v2 in summary:
   **250 programs · 28 categories · 103 plugins · 18 model sets · 28 MCP servers** —
   "Curated ultimate: best tool for every job, all QA-tested," linking SOFTWARE.md in the repo.
-  The artifact source (`~/workspace/ts-spaces/basilisk-iii/index.html`) was SYNCED to the
+  The artifact source was SYNCED to the
   rethemed deployed build, replacing the stale $49,999 source — a future redeploy can no
-  longer revert price, terms, metadata, or theme. Backup before edits:
-  `/root/basilisk-webbundle-backup-2026-12-05.tar.gz` on the Hetzner box.
+  longer revert price, terms, metadata, or theme. **Actual deployed roots on the Hetzner box
+  (verified Dec 10, 2026 — the old `~/workspace/ts-spaces/basilisk-iii/index.html` path is gone):**
+  `/var/www/unitedbeats/basilisk_iii/index.html`, `/var/www/unitedbeats.site/basilisk_iii/index.html`,
+  `/var/www/unitedbeats.online/basilisk_iii/index.html`, `/srv/www/robertpelloni.com/basilisk_iii/index.html`,
+  `/srv/www/robertpelloni.com/shop/index.html`; WP post 44961 lives in the
+  `/srv/www/robertpelloni.com` WordPress (`wp-cli` at `/usr/local/bin/wp`). Backup before edits:
+  `index.html.bak-*` siblings of each file (and historical tarballs under `/root/`).
 - **WORDPRESS (WS2):** real WP Page **"BASILISK III — The Best Computer"**
   (post 44961, slug `basilisk-iii`, published, hero render as featured image) at
   **https://robertpelloni.com/basilisk-iii/** — tiers at current prices, catalog v2 counts,

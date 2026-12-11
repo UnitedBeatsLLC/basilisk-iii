@@ -2,6 +2,22 @@
 
 Format: newest first. Version string comes from `VERSION.md`.
 
+## 0.9.2 — 2026-12-11 — wave1-sales-polish
+### Changed
+- **Price-figure spacing fix** on all 5 static sales pages. Root cause was not missing HTML spaces (source already had them) — the `b3-brand-v1` mono-wrapper + IBM Plex Mono made `$40,000` collide with neighboring glyphs at 12–44px. Fix: CSS `b3-price-space-2026-12-10` (`.mono{padding-inline:.1em}` + word-spacing on prose price contexts) + JS mono-wrapper `padding: 0 .12em`. Backups: `index.html.bak-pre-pricespace-20261211-093846`.
+- **Hero preload** added on all 5 pages (`b3-hero-preload-2026-12-10`): `<link rel="preload" as="image" href="assets/hero.png" fetchpriority="high">`.
+- `PAYMENT-OPS.md` added: deposit-vs-COGS math, wire/ACH template, parts-PO operating rule (received ≥ COGS), Stripe description audit + Robert-only flagship deposit description swap.
+
+### Verified
+- Live CDP check (unitedbeats.org + unitedbeats.site `/basilisk_iii/`): hero preload present with `fetchpriority=high`; `.mono` spans computing `padding-inline` 1.44–2.04px; nav `APEX $57,999`; `.tearly` `Early Bird $999`.
+- WP post 44961 re-checked via `wp post get`: delivery wording present, `NON-REFUNDABLE ONCE PARTS ORDERING BEGINS` complete, mono prices via `b3-mono`, zero Christmas language. Muse's earlier WP complaints were stale — do not "fix" it again.
+- Stripe buyer copy via CDP (SPA — curl is useless): Env EB + Env $1,499 **clean**; Flagship DEPOSIT **still has** `funded by Dec 10 target pre-Christmas US delivery`. No United Beats Stripe API key exists on pink / Hetzner / repo (Hetzner keys are HyperNexus and do not own these links) → description edit is **Robert-only** (exact old/new text in `PAYMENT-OPS.md`).
+
+### Known gaps
+- Stripe deposit Christmas residue on the money page (Robert-only Dashboard edit).
+- No blank spare NVMe — §4A.1 rehearsal still hard-blocked.
+- Flagship landed COGS $28,065 > deposit $20,000 (−$8,065). Parts-PO rule in `PAYMENT-OPS.md` awaiting Robert confirm.
+
 ## 0.9.1 — 2026-12-10 — wave1-honest-copy
 ### Changed
 - **CAMPAIGN fallback language applied to all 6 live surfaces** (unitedbeats.org/.site/.online `/basilisk_iii/`, robertpelloni.com `/basilisk_iii/` + `/shop/`, WP post 44961). Christmas / "funded by Dec 10 / pre-Christmas" language removed. New copy: "Wave 1: 3 build slots, built to order. Estimated delivery 3-4 weeks from deposit; every unit passes the QA gate before shipment."
