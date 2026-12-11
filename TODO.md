@@ -1,37 +1,41 @@
 # TODO.md — immediate work (updated by autonomous loop passes)
 
-Last pass: 2026-12-11 (Bobbi, loop 4b024fe9 pass 2). Status source of truth is this file + REPLAN-2026-12-05.md + CAMPAIGN.md checklist.
+Last pass: 2026-12-11 (Bobbi, loop 4b024fe9 pass 3, `0.9.3`). Status source of truth is this file + REPLAN-2026-12-05.md + CAMPAIGN.md checklist.
 
-## P0 — gating / honesty
-- [ ] **QA-gate rehearsal on pink** (BUILD.md §4A / §4A.1 frozen protocol) — golden image from catalog v2 → restore to **spare blank NVMe only** (NEVER pink's working drives) → clean boot → 4 unattended tasks (DAW track, captioned video, image gen, game scene) → reboot + repeat critical checks → record + publish timestamped QA log → LOCK golden image. **CONFIRMED NEVER RUN** (Muse sidechat, Dec 10). Multi-hour. Protocol is FROZEN — next action is execution on a confirmed blank spare NVMe. **All 10 pink disks are live NTFS — hard-blocked until Robert plugs a blank spare or names a drive he accepts losing. Do not start.**
-- [ ] **Stripe flagship DEPOSIT description still promises pre-Christmas delivery** (money page honesty gap). Exact old/new text + Dashboard path in `PAYMENT-OPS.md`. **Robert-only** — no United Beats Stripe API key exists on pink / Hetzner / repo.
-- [ ] **Parts-PO rule confirm** (Robert): issue a parts PO only when received funds ≥ that unit's landed COGS (flagship $28,065 / APEX $37,616). Deposit $20k is $8,065 short. Drafted in `PAYMENT-OPS.md`.
-- [x] **CAMPAIGN fallback language** — DONE Dec 10 (loop pass 1). Christmas/`pre-Christmas` language removed from all 6 surfaces (5 static + WP 44961). Replaced with: "Wave 1: 3 build slots, built to order. Estimated delivery 3-4 weeks from deposit; every unit passes the QA gate before shipment." Residue cleaned: `$50k … halo` line → `$40,000 flagship is the reference build`; `pledge becomes` → `order becomes`. Verified live, caches flushed. Backups: `index.html.bak-pre-fallback-20261210-233910` on each static path + `/tmp/wp44961-backup-*.html`.
+## P0 — gating / honesty (all remaining items are Robert/physical — software side is done)
+- [ ] **QA-gate rehearsal on pink** (BUILD.md §4A / §4A.1 frozen protocol) — golden image from catalog v2 → restore to **spare blank NVMe only** (NEVER pink's working drives) → clean boot → 4 unattended tasks (DAW track, captioned video, image gen, game scene) → reboot + repeat critical checks → record + publish timestamped QA log → LOCK golden image. **All 10 pink disks are live NTFS (C/D/F/G/I/J/K/L/M/N) — hard-blocked.** Protocol FROZEN. Do not start until Robert plugs a blank spare or names a drive he accepts losing.
+- [ ] **Stripe flagship DEPOSIT description still promises pre-Christmas delivery.** Exact old/new text + Dashboard path in `PAYMENT-OPS.md`. **Robert-only** — CDP Edge has no Stripe session; no United Beats API key on pink / Hetzner / repo / `~/.stripe`. (Hetzner keys are HyperNexus and do not own these links.)
+- [ ] **Parts-PO rule confirm** (Robert): issue a parts PO only when received funds ≥ that unit's landed COGS (flagship $28,065 / APEX $37,616). Deposit $20k is $8,065 short. Operating rule adopted in `PAYMENT-OPS.md` until he rules otherwise.
+- [x] **CAMPAIGN fallback language** — DONE Dec 10 (pass 1). Live on all 6 surfaces. Internal current-copy specs also cleaned Dec 11 (WEBSITE/CAMPAIGN/BUILD/ROADMAP) so Christmas wording cannot be re-pasted.
 - [ ] Publish rehearsal recording + timestamped QA log to sales pages (blocked on the rehearsal).
 
-## P1 — sales readiness (Robert-only or Robert-gated)
-- [x] **Price-figure spacing fix** — DONE Dec 11 (pass 2). Source HTML already had spaces; the mono-wrapper CSS/JS made `$40,000` look cramped. Padding fix live on all 5 pages + verified via CDP (unitedbeats.org + unitedbeats.site). Backups `index.html.bak-pre-pricespace-20261211-093846`.
-- [x] **Hero preload** — DONE Dec 11 (pass 2). `assets/hero.png` with `fetchpriority=high` on all 5 pages, verified live.
-- [x] **WP 44961 re-verified Dec 11** — delivery wording complete, `BEGINS` not truncated, mono prices, zero Christmas language. Do not re-edit.
-- [ ] Payment readiness: wire/ACH details for flagship/APEX quotes (template in `PAYMENT-OPS.md`); card path for Environment. Don't count unsettled payments as capital.
-- [ ] Google Merchant Center (Robert's Google sign-in): account under United Beats LLC, claim unitedbeats.org, verification tag, feed upload — see GOOGLE-SHOPPING-SETUP.md.
-- [ ] PCPartPicker: 9-part list built ($16,994.47 shown); saved login rejected twice. Needs working username or browser takeover, then add 5 custom parts ($10,719) and save as "BASILISK III — Flagship".
-- [ ] Video: 3–5 min real screen-capture of rehearsal / superdawmcp track + Robert 30s intro. No CGI.
-- [ ] Launch post drafts (social_publishing) — **nothing posts until Robert says go**.
+## P1 — sales readiness
+- [x] **Price-figure spacing fix** — DONE Dec 11 (pass 2). CDP-verified on org + site.
+- [x] **Hero preload** — DONE Dec 11 (pass 2).
+- [x] **WP 44961 re-verified Dec 11** — already clean. Do not re-edit.
+- [x] **Invoice template** — DONE Dec 11 (pass 3), in `PAYMENT-OPS.md`.
+- [x] **Launch post drafts** — DONE Dec 11 (pass 3), in `CAMPAIGN.md` ("LAUNCH POST DRAFTS"). **Nothing posts until Robert says go.**
+- [x] **Checkout-copy CDP sweep + residue scanner** — DONE Dec 11 (pass 3): `scripts/checkout-copy-sweep.mjs`, `scripts/residue-scan.py`.
+- [ ] Payment readiness: wire/ACH bank fields (Robert). Template ready in `PAYMENT-OPS.md`.
+- [ ] Google Merchant Center (Robert's Google sign-in) — CDP profile is logged out of Google.
+- [ ] PCPartPicker: needs working username or browser takeover.
+- [ ] Video: 3–5 min real screen-capture of rehearsal / superdawmcp track + Robert 30s intro. No CGI. Blocked on rehearsal.
+- [ ] **Robert says go on launch posts** (drafts are ready).
 
 ## P2 — copy / polish residue
-- [x] Confirm joke slogan stays OFF public pages — VERIFIED Dec 10 (no `prostitute` / Neuroticfish / "toy of the century" on any live surface).
-- [x] Live-page wording residue cleaned Dec 10: "The $50k machine is the halo" → "The $40,000 flagship is the reference build"; "how a pledge becomes a shipped machine" → "how an order becomes a shipped machine".
-- [ ] README status line is stale ("Dec 3… nothing published, nothing spent"). Refresh to Dec 5/10 reality + note APEX inquiry-only. Commit only if asked.
-- [ ] DESIGN.md header still says "Nothing published, nothing spent" (Dec 3 draft status). Same treatment as README.
+- [x] Confirm joke slogan stays OFF public pages — VERIFIED Dec 10 + Dec 11 CDP (all 5 surfaces).
+- [x] Live-page wording residue cleaned Dec 10; internal current-copy specs cleaned Dec 11.
+- [x] README status line refreshed Dec 11 (was "Dec 3… nothing published").
+- [x] DESIGN.md header refreshed Dec 11.
 
-## P3 — watch rig / ops (grew out of sidechat)
+## P3 — watch rig / ops
 - [ ] OBS "BobbiWatch" proven on pink, HD60 Pro verified live Dec 10. Owed from Robert: plug laptop HDMI into the card for real 1080p60 verify; flag list; retention rule before any continuous watching.
 - [ ] Pink webcam still wedged (duplicate Unknown device instance) — desk-side replug / Device Manager cleanup.
 - [ ] Bobbi Page first post — offered Dec 7, still unanswered.
 
 ## Done recently
-- [x] Price-space CSS/JS + hero preload live on all 5 pages, CDP-verified (pass 2, Dec 11).
+- [x] **Pass 3 ops-complete (`0.9.3`)**: invoice template, launch post drafts, checkout-copy sweep, residue scanner, README/DESIGN refresh, Christmas wording stripped from internal current-copy specs. CDP-verified all 5 live surfaces clean.
+- [x] Price-space CSS/JS + hero preload live on all 5 pages, CDP-verified (pass 2, `0.9.2`).
 - [x] PAYMENT-OPS.md (deposit vs COGS, wire/ACH template, Stripe desc audit + Robert-only swap text).
 - [x] Git object store repair (corrupt since ~Dec 8) — regrafted, main at 528c524 clean.
 - [x] Council replan adopted Dec 5 (APEX $57,999 inquiry-only, Wave 1 scope, deposit terms final, Indiegogo decoupled).

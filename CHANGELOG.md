@@ -2,6 +2,24 @@
 
 Format: newest first. Version string comes from `VERSION.md`.
 
+## 0.9.3 — 2026-12-11 — wave1-ops-complete
+### Added
+- `PAYMENT-OPS.md` invoice template (Flagship/APEX balance, wire/ACH, terms matching published copy).
+- `CAMPAIGN.md` **LAUNCH POST DRAFTS** (X short, LinkedIn/Facebook long, builder-note) — drafts only, gated on QA log + Robert's go. Posting rules attached (no Christmas language, no joke slogan, prices match live pages).
+- `scripts/checkout-copy-sweep.mjs` — standing CDP sweep of all 3 `buy.stripe.com` links; flags Christmas/joke-slogan residue on money surfaces. Empty SPA body is a failure, not a pass.
+- `scripts/residue-scan.py` — static/URL honesty-residue scanner (`pre-Christmas`, `funded by Dec`, `$50k machine`, `pledge becomes`, joke slogan, wrong mirror hostname).
+
+### Changed
+- `README.md` / `DESIGN.md` status lines refreshed off the stale Dec 3 "nothing published" text → Wave 1 live, QA proof still missing.
+- Christmas / funded-by-Dec wording **stripped from internal current-copy specs** so it cannot be re-pasted: `WEBSITE.md` LIVE STATE quotes (3 places), `CAMPAIGN.md` tier table + Wave 1 Terms + FAQ, `BUILD.md` tagline (`pledge becomes` → `order becomes`), `ROADMAP.md` honesty row marked DONE. Historical docs (`REPLAN-2026-12-05.md`, CHANGELOG entries, transcript) left intact.
+
+### Verified
+- CDP residue sweep on all 5 live surfaces (unitedbeats.org/.site/.online, robertpelloni.com `/basilisk_iii/` + `/shop/`): **zero** Christmas, joke-slogan, `$50k machine`, or `pledge becomes` hits. Hero preload present on mirrors.
+- Checkout-copy sweep confirms: Env EB + Env $1,499 clean; **Flagship DEPOSIT still has** `funded by Dec 10 target pre-Christmas` — Robert-only Dashboard edit (text in PAYMENT-OPS.md). CDP Edge has no Stripe/Google session.
+
+### Still blocked (not software)
+- Blank spare NVMe (QA rehearsal) · Stripe Dashboard login (deposit description) · Google/PCPartPicker logins · wire/ACH bank fields · watch-rig HDMI · launch-post go.
+
 ## 0.9.2 — 2026-12-11 — wave1-sales-polish
 ### Changed
 - **Price-figure spacing fix** on all 5 static sales pages. Root cause was not missing HTML spaces (source already had them) — the `b3-brand-v1` mono-wrapper + IBM Plex Mono made `$40,000` collide with neighboring glyphs at 12–44px. Fix: CSS `b3-price-space-2026-12-10` (`.mono{padding-inline:.1em}` + word-spacing on prose price contexts) + JS mono-wrapper `padding: 0 .12em`. Backups: `index.html.bak-pre-pricespace-20261211-093846`.

@@ -105,7 +105,7 @@ systems architect, builder of TormentNexus and superdawmcp — building under Un
 |---|---:|---|---|
 | **THE ENVIRONMENT — Early Bird** (limit 100) | $999 | **On sale now (digital).** The full software environment + AI/MCP harness for your own machine (min spec in FAQ), remote install assist, 4 lessons, 1 yr updates | Immediate / rolling |
 | **THE ENVIRONMENT** | $1,499 | **On sale now (digital).** Same as Early Bird, standard price | Immediate / rolling |
-| **THE BEST COMPUTER** (flagship) | $40,000 | **Wave 1: max 3 slots, direct only.** Full flagship BOM (page + FAQ), every add-in, 10 lessons incl. 2 studio sessions, 2 yrs subscription, priority line, numbered builder's plate. **Orders funded by Dec 10 target pre-Christmas US delivery** (a target, not a guarantee — see Terms) | Christmas window for Dec-10-funded orders; wave order after |
+| **THE BEST COMPUTER** (flagship) | $40,000 | **Wave 1: max 3 slots, direct only.** Full flagship BOM (page + FAQ), every add-in, 10 lessons incl. 2 studio sessions, 2 yrs subscription, priority line, numbered builder's plate. **Built to order. Estimated delivery 3-4 weeks from deposit** — see Terms | Built to order, funded order; QA gate before ship |
 | **BASILISK III APEX** | $57,999 | **Wave 1: INQUIRY / WIRE-QUOTE ONLY — not a checkout item.** The flagship with one swap: **RTX PRO 6000 Blackwell 96GB** in place of the RTX 5090 — 70B-class local models and full video pipelines entirely in VRAM. Same everything else: 64-core Threadripper PRO, 256GB ECC, 16TB flash, RME interface, every add-in, 10 lessons incl. 2 studio sessions, 2 yrs subscription, priority line, numbered builder's plate | Quoted per inquiry |
 | **STUDIO** | $14,999 | **Not a Wave 1 offer** — future waves / inquiry only | — |
 | **TAKE OVER THE WORLD KIT** | $69,999 | **Not a Wave 1 offer** — future waves / inquiry only | — |
@@ -120,9 +120,9 @@ block (5 hrs, $1,000) · on-site setup day ($1,500 + travel) · extra Environmen
 
 ## WAVE 1 TERMS (published — plain language)
 
-- **Christmas language (honest):** **Orders funded by Dec 10 target pre-Christmas US delivery.**
-  That is a target, not a guarantee. A small slip past Christmas is possible and is disclosed here,
-  in advance — we ship only units that pass the QA gate, never a rushed box to hit a date.
+- **Delivery language (honest, LIVE):** **Wave 1: 3 build slots, built to order. Estimated delivery
+  3-4 weeks from deposit; every unit passes the QA gate before shipment.** Do not restore any
+  holiday / "funded by Dec 10" / pre-Christmas wording — superseded Dec 10, 2026.
 - **Procurement:** order-triggered only. No parts are ordered until the buyer's funds have
   **cleared** (not merely been sent). No speculative inventory.
 - **QA gate:** no unit ships unless its own AI harness, unattended, builds a DAW track, cuts a
@@ -156,9 +156,8 @@ including every project file.
 **Minimum spec for THE ENVIRONMENT tier?** Windows 11 machine, 32GB RAM, an NVIDIA GPU with 12GB+
 VRAM (RTX 4070-class or better), 200GB free. Linux-side features need a second drive/partition.
 **Shipping?** US lower 48 included for hardware tiers; AK/HI and international at cost, calculated
-at order. Insured, signature required. Environment is digital, worldwide. **Orders funded by
-Dec 10 target pre-Christmas US delivery** — a target, not a guarantee; a small slip is possible
-and pre-disclosed (Wave 1 Terms).
+at order. Insured, signature required. Environment is digital, worldwide. **Built to order —
+estimated delivery 3-4 weeks from deposit; every unit passes the QA gate before shipment** (Wave 1 Terms).
 **Refunds?** Full refund any time before your unit enters production. Once production starts,
 the deposit terms in Wave 1 Terms above apply (final terms — approved by Robert, Dec 5, 2026). Hardware carries
 manufacturer warranties plus our build/QA warranty on integration (see Wave 1 Terms).
@@ -188,9 +187,9 @@ renders of the exact decided configuration, labelled as such. Unit 001 photos re
 |---|---|
 | **Dec 5–7, 2026** | **QA-gate rehearsal on pink** (BUILD.md §4A): golden image built from catalog v2, restored to a spare blank NVMe, clean boot, all 4 unattended QA tasks, reboot + repeat, run recorded + timestamped QA log published as the proof asset. Golden image locked after (versions pinned, auto-updates off) |
 | Dec 7, 2026 | Wave 1 direct offer live on our own sites (pages already live; terms/prices updated to this document) |
-| **Dec 10, 2026** | **Funded-by date for the Christmas target**: orders funded by Dec 10 target pre-Christmas US delivery (target, not a guarantee) |
-| Dec 2026 | First cleared flagship order → parts ordered (order-triggered only) → **Unit 001 built + QA gate on its own silicon** → photos replace concept renders |
-| Dec 19–22, 2026 | Ship window for units that pass the gate, in funded order. Ship only what passes |
+| **Dec 10, 2026** | ~~Funded-by date for the Christmas target~~ — **superseded Dec 10 by the honesty fallback.** Public language is now: *Wave 1: 3 build slots, built to order. Estimated delivery 3-4 weeks from deposit; every unit passes the QA gate before shipment.* Do not restore Christmas wording to any surface. |
+| Dec 2026 | First cleared flagship order → parts ordered (order-triggered only, received ≥ COGS) → **Unit 001 built + QA gate on its own silicon** → photos replace concept renders |
+| After QA pass | Ship in funded order. Ship only what passes the gate |
 | Later (no date set) | Indiegogo, if used at all: **Environment-only**, after Wave 1 proof. Studio / World Kit return as future-wave offers |
 
 *Reasoning: the council's condition was proof before promises — rehearsal first, golden image
@@ -207,7 +206,61 @@ hardware follows cleared funds and the gate, never the other way around.*
 - [ ] Confirm the joke slogan stays OFF the public pages (DESIGN.md §10 — builder's-plate easter egg only)
 - [ ] Video: 3–5 min screen-capture of the rehearsal / superdawmcp building a track (real footage), Robert to camera for 30 sec intro. No CGI product video.
 - [ ] Payment readiness for direct orders (wire/ACH details for flagship/APEX quotes; card path for Environment) — don't count unsettled payments as capital
-- [ ] Launch post drafts (social_publishing) — nothing posts until Robert says go
+- [x] Launch post drafts — **written Dec 11, see "LAUNCH POST DRAFTS" below. Nothing posts until Robert says go.**
+
+## LAUNCH POST DRAFTS (2026-12-11 — DRAFTS ONLY, DO NOT POST)
+
+*Gate: these go out only after the QA-gate rehearsal log exists and Robert says go. Concept renders must stay labelled. No Christmas language. No joke slogan. Legal line "United Beats LLC" on anything public.*
+
+### Short (X/Twitter, ~280 chars)
+```
+BASILISK III is live for Wave 1.
+
+The best hardware money can buy, a hand-built creative + AI software environment, and an AI that drives your tools live — not a chatbot next to them.
+
+3 build slots. Built to order. Every unit passes our QA gate before it ships.
+
+unitedbeats.org/basilisk_iii/
+```
+
+### LinkedIn / Facebook (longer)
+```
+Today we're opening Wave 1 of BASILISK III — The Best Computer.
+
+This isn't another tower with a sticker on it. It's a finished creative civilization in a box:
+• The best hardware money can buy, assembled and tuned
+• A hand-built software environment with the serious creative and AI tools preinstalled, patched, licensed, and configured
+• An AI harness wired into those tools through MCP, so the model drives Ableton, REAPER, your NLE, your engine — live, with you
+• Your project files stay yours. Free lessons until you can fly it.
+
+Wave 1 is intentionally small: 3 Flagship build slots at $40,000, built to order. Estimated delivery 3–4 weeks from deposit. Every unit passes the QA gate before shipment.
+
+We're also shipping the BASILISK III Environment as a digital release ($1,499 · Early Bird $999) for people who want the software civilization on hardware they already own.
+
+Proof before promises: our own superdawmcp harness already drove Ableton Live end-to-end and produced a complete 128-bar psytrance track. That's the floor, not the ceiling.
+
+Details + tiers: unitedbeats.org/basilisk_iii/
+
+Built by Robert Pelloni · United Beats LLC (Michigan)
+```
+
+### Builder-note (casual, Robert's voice — optional)
+```
+I got tired of LLMs that "help" you make music by describing music. So I built the machine where the model opens the DAW and builds the track.
+
+BASILISK III. Wave 1 is 3 slots. Built to order, QA-gated, 3–4 weeks from deposit.
+
+If you want the software environment on your own hardware, the Environment release is $999 early bird.
+
+unitedbeats.org/basilisk_iii/
+```
+
+### Rules for whoever posts
+- Do **not** restore "pre-Christmas", "funded by Dec 10", or any holiday delivery promise.
+- Do **not** put the joke slogan / "toy of the century" / Neuroticfish line anywhere public.
+- Concept renders stay labelled as concept renders until real unit photos exist (post-rehearsal).
+- Prices must match the live pages: Flagship $40,000 · Env $1,499 / EB $999 · APEX $57,999 inquiry-only.
+- Link the canonical page: `https://unitedbeats.org/basilisk_iii/`
 
 ## Platform facts relied on (researched Dec 3, 2026 — HISTORICAL: Indiegogo decoupled Dec 5, 2026; retained for the possible later Environment-only use)
 Indiegogo is now **all-or-nothing** (flexible funding ended Oct 2025) · 5% platform fee + payment

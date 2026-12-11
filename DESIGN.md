@@ -1,6 +1,6 @@
 # DESIGN.md — THE BEST COMPUTER: The Whole Design
 
-*Prepared Dec 3, 2026. Status: launch-ready draft for Robert's approval. Nothing published, nothing spent.*
+*Prepared Dec 3, 2026 · live-state refresh Dec 11, 2026. Wave 1 sales pages + Stripe are live (see WEBSITE.md LIVE STATE + VERSION.md). QA-gate rehearsal proof still missing — 1.0.0 stays reserved for golden-image LOCKED.*
 
 ---
 

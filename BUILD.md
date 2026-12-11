@@ -1,6 +1,6 @@
 # BUILD.md — Build Scripts, Imaging Pipeline & QA
 
-*How a pledge becomes a shipped, verified machine — repeatably, from config-as-code.*
+*How an order becomes a shipped, verified machine — repeatably, from config-as-code.*
 
 ---
 

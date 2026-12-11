@@ -77,7 +77,7 @@ included until you can fly it.
 track's project file, free."*
 
 *Flagship $40,000 — Wave 1: 3 slots only · The Environment for your own machine $999 early bird ·
-Orders funded by Dec 10 target pre-Christmas US delivery (a target, not a guarantee)*
+Built to order. Estimated delivery 3-4 weeks from deposit; every unit passes the QA gate before shipment.*
 
 [hero.png — caption: *Concept render of the flagship configuration. Real photos of Unit 001 land
 the week it's built — we label renders as renders.*]
@@ -123,8 +123,8 @@ everything still opens. That's the point.
 
 [ **Order / inquire →** ] · [ **Join the launch list** ]
 
-*Wave 1 terms, plainly: orders funded by Dec 10 target pre-Christmas US delivery (target, not a
-guarantee); parts are ordered only after your funds clear; no unit ships until it passes our
+*Wave 1 terms, plainly: Wave 1 is 3 build slots, built to order. Estimated delivery 3-4 weeks from
+deposit; parts are ordered only after your funds clear; no unit ships until it passes our
 4-task AI QA gate on its own silicon.*
 
 ## SECTION — OBSOLESCENCE, ANSWERED
@@ -136,8 +136,8 @@ RAM doubles in a slot, a second GPU drops in a slot. You bought a practice, not 
 ## FAQ (short form — full FAQ on the campaign page)
 
 **Can I just buy the parts myself?** Yes — and then buy The Environment tier and get everything
-that makes them a product. **Will it arrive by Christmas?** Orders funded by Dec 10 *target*
-pre-Christmas US delivery — a target, not a guarantee; we ship only what passes the QA gate. **Do my projects require a subscription?** Never. **Is the AI local?**
+that makes them a product. **When will it arrive?** Built to order — estimated delivery 3-4 weeks
+from deposit; we ship only what passes the QA gate. **Do my projects require a subscription?** Never. **Is the AI local?**
 It can be, entirely. **Are those photos real?** They're labelled concept renders until Unit 001 is
 built; then real photos replace them. We'd rather label a render than fake a photo.
 

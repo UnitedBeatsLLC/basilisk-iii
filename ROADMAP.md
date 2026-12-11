@@ -7,7 +7,7 @@ Tier discipline (autonomous loop): Tier 1 gets the majority of effort, Tier 2 st
 |---|---|---|
 | QA-gate rehearsal pass | Timestamped log + recording on spare NVMe boot; 4 unattended tasks green; reboot re-check green; golden image LOCKED | **NOT RUN** — gating |
 | Proof asset published | Recording + log live on sales pages | Blocked on rehearsal |
-| Honest live copy | Christmas/QA language matches actual proof state | Fallback swap pending Robert |
+| Honest live copy | Christmas/QA language matches actual proof state | **DONE Dec 10–11** (fallback live on 6 surfaces; Stripe deposit desc still Robert-only) |
 | First funded flagship | Cleared funds → parts order → Unit 001 build | Order-triggered; no order yet |
 | Environment sales hygiene | Merchant Center + feed live; card path clean | Robert-only steps open |
 

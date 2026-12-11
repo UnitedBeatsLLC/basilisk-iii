@@ -7,8 +7,11 @@ always yours, and free lessons until you can fly it.
 
 Built by Robert Pelloni · United Beats LLC (Michigan).
 
-> **Status (Dec 3, 2026):** launch-ready design package, prepared for Robert's approval. Nothing
-> published, nothing spent. This repo is the design/development home for BASILISK III.
+> **Status (Dec 11, 2026):** Wave 1 direct sales are **live** — 5 sales pages + WP post 44961,
+> Stripe payment links (Env $999/$1,499, Flagship 50% deposit $20,000), Brand Standard v1,
+> honest "built to order · 3–4 weeks" delivery language. APEX is inquiry-only at $57,999.
+> **QA-gate rehearsal proof is still missing** (blocked on a blank spare NVMe) — that proof is
+> the gate before 1.0.0 and before any launch post goes out. Repo version: see `VERSION.md`.
 
 ## The insight
 

@@ -86,8 +86,48 @@ After the swap, re-read the link via CDP and confirm `pre-Christmas` is gone.
 - [ ] Robert confirms the operating rule on parts POs (received ≥ COGS) or overrides it
 - [ ] **Robert edits the flagship DEPOSIT Stripe description** (exact text above) — last Christmas-residue surface on a money page
 - [ ] E2E Stripe journey tested with a $0/low-amount test product or a live deposit he accepts (we do **not** fire real $20k charges unattended)
-- [ ] Invoice template for Flagship/APEX balance (wire instructions + build-window date)
 - [ ] Bookkeeping: deposit = deferred revenue until ship; do not treat as income early
+
+## Invoice template — Flagship / APEX balance (paste-ready)
+
+Use when the deposit has cleared and the balance is due (Flagship), or when an APEX quote converts to a wire/ACH order.
+
+```
+UNITED BEATS LLC
+Invoice #[sequential]
+Date: [YYYY-MM-DD]
+Due: on receipt (required before shipment)
+
+Bill to:
+  [Buyer name]
+  [Buyer email]
+
+Description
+  BASILISK III Flagship — balance due before shipment
+  Build slot: Wave 1 / #[1-3]          (or APEX quote #[n])
+  Reference: BASILISK-FLAGSHIP-001     (or your quote number)
+
+  Total system price              $40,000.00   (or APEX $57,999.00)
+  Less deposit received           -$20,000.00  (skip for APEX wire-in-full)
+  Balance due                     $20,000.00
+
+Payment method
+  Wire or ACH preferred (details below). Card is not offered for the balance.
+  Account holder: United Beats LLC
+  Bank:            [Robert fills]
+  Routing (ACH):   [Robert fills]
+  Account:         [last 4 only on invoices]
+  SWIFT/BIC:       [Robert fills or N/A]
+  Reference:       BASILISK-FLAGSHIP-001
+
+Terms (must match the published terms)
+  - Deposit is non-refundable once parts ordering begins.
+  - Parts are ordered only when funds clear.
+  - Wave 1: 3 build slots, built to order. Estimated delivery 3-4 weeks from deposit.
+  - Every unit passes the QA gate before shipment.
+  - Email the wire confirmation the same day. A slot is held when funds CLEAR,
+    not when they are sent. We confirm clearance and your build-window date in writing.
+```
 
 ## Don'ts
 - Don't count unsettled payments as capital.
