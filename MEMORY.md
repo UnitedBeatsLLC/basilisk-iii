@@ -21,17 +21,20 @@ This is the repo-side memory the autonomous loop and any harness must read first
 - Wave 1 direct sales LIVE (5 pages + WP post 44961). Stripe links live. Brand Standard v1 deployed Dec 8.
 - Pricing: Flagship $40,000 (max 3, direct) · Env $1,499 / EB $999 · APEX $57,999 inquiry-only · Studio/TOTWK out of Wave 1.
 - Deposit terms FINAL: 50% to start, balance before shipment, non-refundable once parts ordering begins.
-- **QA-gate rehearsal: NOT RUN.** Confirmed by Muse (sidechat `607deed8-0f92-47e0-ac53-2c33377969d0`) on Dec 10. No log anywhere. This is the gating condition.
-- **Fallback copy applied Dec 10** (loop pass 1): Christmas language removed from all 6 surfaces; "built to order · est. 3–4 weeks from deposit · every unit passes the QA gate" is live. Residue (`$50k halo`, `pledge becomes`) cleaned. QA protocol frozen at BUILD.md §4A.1.
+- **QA-gate rehearsal: NOT RUN.** Confirmed by Muse (sidechat `607deed8-0f92-47e0-ac53-2c33377969d0`) on Dec 10. No log anywhere. This is the gating condition. **All 10 pink disks are live NTFS — hard-blocked until a blank spare NVMe exists.**
+- **Fallback copy applied Dec 10** (loop pass 1, `0.9.1`): Christmas language removed from all 6 surfaces; "built to order · est. 3–4 weeks from deposit · every unit passes the QA gate" is live. Residue (`$50k halo`, `pledge becomes`) cleaned. QA protocol frozen at BUILD.md §4A.1.
+- **Sales polish Dec 11** (loop pass 2, `0.9.2` `49bac06`): price-figure spacing fix (mono-wrapper padding, NOT missing HTML spaces) + hero preload live on all 5 pages, CDP-verified. `PAYMENT-OPS.md` added (deposit vs COGS, wire/ACH, parts-PO rule). **Stripe flagship DEPOSIT description still has Christmas residue** — Robert-only Dashboard edit (text in PAYMENT-OPS.md). Env links clean. WP 44961 already clean — do not re-edit.
 
 ## Tooling gotchas
-- CDP helper: `C:\Users\hyper\workspace\browser-tools\cdp.mjs` — **always `bring` before timed evaluates** (background tab timer throttling). Match tabs by id prefix / thread UUID, not just "muse.ai".
+- CDP helper: `C:\Users\hyper\workspace\browser-tools\cdp.mjs` — usage `<url-substring> eval|eval-file|bring`. It does **not** create tabs. Open audit tabs via `http://127.0.0.1:9222/json/new?<url>` (PUT), match by tab-id prefix. **Always `bring` before timed evaluates** (background tab timer throttling). Wrap eval-file scripts in an IIFE (top-level `const` re-declares fail).
+- Stripe checkout pages are a **client-rendered SPA** — curl is useless. Always read buyer copy via CDP `document.body.innerText`.
+- Two Stripe accounts: Hetzner `sk_live_51TxqfgPIS…` / `rk_live_…` = HyperNexus (does NOT own BASILISK links). BASILISK `buy.stripe.com` links live on Robert's personal **United Beats** account — no API key on pink / Hetzner / repo / `~/.stripe`. Never log key values.
 - Muse tabs churn; re-list `/json/list` before assuming a tab lives. **Do not `location.reload()`** a hydrated muse tab.
 - Muse sidechat DOM: rows `[data-testid=hatch-thread-row]`, thread `div[class*=hatch-chat-thread]`, composer `textarea[placeholder=Message]`, send `button[aria-label=Send]`. React textarea needs native value setter + input/change events.
-- Git submodule repair recipe: don't fight `git fetch` against a corrupt pack — clone fresh, graft `.git/objects`, fetch, `checkout -B main origin/main`. Archive branch on origin: `archive/basilisk-iii-workdir-2026-12-09`.
+- Git submodule repair recipe: don't fight `git fetch` against a corrupt pack — clone fresh, graft `.git/objects`, fetch, `checkout -B main origin/main`. Archive branch on origin: `archive/basilisk-iii-workdir-2026-12-09`. **`basilisk-iii/.git` is a 37-byte gitfile (`gitdir: ../.git/modules/basilisk-iii`) — if it vanishes, `git status` silently falls through to parent `workspace.git`.**
 - PowerShell on this box (no `&&`; use `;`). `$env:MIMO_NODE`, `$env:MIMO_PYTHON`, `$env:MIMO_RIPGREP_PATH`.
-- Site source lives on **Hetzner** (`~/workspace/ts-spaces/basilisk-iii/index.html`), not on pink. Muse sandbox paths are not Windows paths.
+- Deploy roots on Hetzner (NOT `~/workspace/ts-spaces/...` — gone): `/var/www/unitedbeats{,.site,.online}/basilisk_iii/index.html`, `/srv/www/robertpelloni.com/basilisk_iii/` + `.../shop/`, WP 44961 in `/srv/www/robertpelloni.com` (`wp-cli --path=/srv/www/robertpelloni.com --allow-root`; `--field=content` works).
 
 ## Owner split
-**Needs Robert:** QA-rehearsal go · fallback-language go · Google Merchant Center · PCPartPicker login · wire/ACH playbook · Bobbi Page post · watch-rig HDMI + flags + retention · launch-post go.
-**Agent can do once gated:** run §4A rehearsal (spare NVMe) · fallback language swap · live-page QA crawl + fix non-outward defects · doc governance · prepare (not publish) proof assets.
+**Needs Robert:** blank spare NVMe (QA rehearsal) · **Stripe deposit description edit** (paste-ready text in PAYMENT-OPS.md) · **confirm parts-PO rule received≥COGS** · Google Merchant Center · PCPartPicker login · wire/ACH bank fields · Bobbi Page post · watch-rig HDMI + flags + retention · launch-post go.
+**Agent can do once gated:** run §4A rehearsal (spare NVMe only) · live-page QA crawl + fix non-outward defects · doc governance · prepare (not publish) proof assets · CDP checkout-copy sweep.
