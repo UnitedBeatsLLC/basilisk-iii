@@ -208,9 +208,9 @@ hardware follows cleared funds and the gate, never the other way around.*
 - [ ] Payment readiness for direct orders (wire/ACH details for flagship/APEX quotes; card path for Environment) — don't count unsettled payments as capital
 - [x] Launch post drafts — **written Dec 11, see "LAUNCH POST DRAFTS" below. Nothing posts until Robert says go.**
 
-## LAUNCH POST DRAFTS (2026-12-11 — DRAFTS ONLY, DO NOT POST)
+## LAUNCH POST DRAFTS (2026-12-11)
 
-*Gate: these go out only after the QA-gate rehearsal log exists and Robert says go. Concept renders must stay labelled. No Christmas language. No joke slogan. Legal line "United Beats LLC" on anything public.*
+*RELEASED by Robert Dec 12, 2026 ("launch posts go") — carrying the fallback honesty language; the QA-gate rehearsal has NOT run and no post claims it has. Facebook (long post): PUBLISHED Dec 12, 2026 on Robert's profile — https://facebook.com/100004722252940/posts/pfbid028RJMzuBdKa23KwKv9FpxdfzPbeqwfUKgxBp4vjZF7hzvAjLwDwDkvwSS7PCFSRY9l/ (the United Beats Page route caps post text at 1,024 characters via the CLI, so the 1,157-character draft ran at full length on the profile). X (short post) and LinkedIn (long post): pending — both are browser-route only, no connector. Builder-note: optional, not yet posted. Concept renders stay labelled. No Christmas language. No joke slogan. Legal line "United Beats LLC" on anything public.*
 
 ### Short (X/Twitter, ~280 chars)
 ```
