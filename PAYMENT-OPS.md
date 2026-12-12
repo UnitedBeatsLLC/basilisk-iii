@@ -2,6 +2,8 @@
 
 *Created 2026-12-10 loop pass 2. Bank details are Robert-only; this file holds the math, the rules, and the paste-ready wire/ACH paragraph with placeholders.*
 
+*STATUS — Dec 12, 2026: the parts-ordering rule in this file (a parts purchase order is issued only when received funds ≥ that unit's landed COGS) is **APPROVED by Robert — formally OK'd Dec 12, 2026 — and IN FORCE**.*
+
 ## Cash math — deposit vs COGS (the number that matters)
 
 ### Flagship ($40,000)
@@ -34,7 +36,7 @@ Procurement rule (Dec 5): *"order-triggered ONLY — no parts are ordered until 
 
 Together these literally allow a parts PO on a cleared $20,000 deposit that is **$8,065 short of landed COGS**. For 3 slots that is a ~$24k working-capital float if all three come in at once, plus assembly/lessons labor.
 
-**Operating rule this file adopts until Robert rules otherwise (and worth codifying into Terms):**
+**Operating rule — APPROVED by Robert Dec 12, 2026, and in force (worth codifying into Terms):**
 1. A cleared **deposit** starts: slot reservation, imaging work, parts *sourcing quotes* locked, build sheet opened.
 2. A parts **purchase order** is issued only when **received funds ≥ that unit's landed COGS** (flagship $28,065 / APEX $37,616). That is: deposit + a partial balance draw, or full payment.
 3. Non-refundable clock starts at the parts PO, matching the existing wording — it already says "once parts ordering begins".
@@ -83,7 +85,7 @@ After the swap, re-read the link via CDP and confirm `pre-Christmas` is gone.
 
 ## Checklist
 - [ ] Robert fills bank fields above (or nukes this section and uses an invoice PDF)
-- [ ] Robert confirms the operating rule on parts POs (received ≥ COGS) or overrides it
+- [x] Robert confirms the operating rule on parts POs (received ≥ COGS) — **APPROVED Dec 12, 2026**
 - [ ] **Robert edits the flagship DEPOSIT Stripe description** (exact text above) — last Christmas-residue surface on a money page
 - [ ] E2E Stripe journey tested with a $0/low-amount test product or a live deposit he accepts (we do **not** fire real $20k charges unattended)
 - [ ] Bookkeeping: deposit = deferred revenue until ship; do not treat as income early
