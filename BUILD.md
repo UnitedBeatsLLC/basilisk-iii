@@ -66,7 +66,7 @@ backup job runs and restores a test file · update channel applies a test bundle
 2. **Make video**: cut a 30-sec captioned video from sample footage via the video MCP + FFmpeg chain.
 3. **Make an image**: generate an image in ComfyUI.
 4. **Make a build**: compile+run a hello-world game scene in Godot.
-A unit whose AI can't do all four is not "THE BEST COMPUTER" — it's a parts pile, and it goes back to
+A unit whose AI can't do all four is not "BASILISK III" — it's a parts pile, and it goes back to
 the bench, not into a box. QA logs (incl. the rendered track) are saved to the unit record; the track
 ships on the machine as the buyer's first project file.
 
@@ -117,7 +117,7 @@ Edit this block only by re-opening the gate deliberately and re-freezing.*
 - Timestamped QA log: image hash, spare serial, per-task pass/fail + duration + artifacts, reboot re-check, environment (driver/OS/harness versions).
 - Explicit `GOLDEN IMAGE LOCKED` line with the image hash + date, or an explicit failure report with what broke.
 
-**Pass rule:** every check green, or the unit is not "THE BEST COMPUTER" and goes back to the bench. A documented failure is worth more than an unpublished pass.
+**Pass rule:** every check green, or the unit is not "BASILISK III" and goes back to the bench. A documented failure is worth more than an unpublished pass.
 
 ## 5. Sourcing & logistics
 

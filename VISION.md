@@ -1,6 +1,6 @@
-# VISION.md — BASILISK III (THE BEST COMPUTER)
+# VISION.md — BASILISK III
 
-One sentence: **the best computer — a finished, proven, creative-production workstation where the software environment is the product, not an afterthought.**
+One sentence: **BASILISK III — a finished, proven, creative-production workstation where the software environment is the product, not an afterthought.**
 
 ## Why this exists
 Normal "AI PCs" sell parts and a Windows image. Buyers spend weeks installing, licensing, wiring tools together, and still don't have a coherent studio. BASILISK III ships a **curated, QA-gated environment** — DAWs, video, 3D, local AI, MCP harness, custom patches — built and proven as one product, with lessons so the buyer can actually use it.

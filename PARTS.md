@@ -1,4 +1,4 @@
-# PARTS.md — THE BEST COMPUTER: Parts, Picked. (Flagship BOM)
+# PARTS.md — BASILISK III: Parts, Picked. (Flagship BOM)
 
 **Prices checked: Thursday, December 3, 2026 (America/Detroit), live web listings.**
 ⚠️ **Prices are volatile** (active GDDR7/RAM price spike). Every price is re-verified the morning parts

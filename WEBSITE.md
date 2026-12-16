@@ -28,7 +28,7 @@ All renders labelled as concept renders wherever used.*
   `/srv/www/robertpelloni.com/shop/index.html`; WP post 44961 lives in the
   `/srv/www/robertpelloni.com` WordPress (`wp-cli` at `/usr/local/bin/wp`). Backup before edits:
   `index.html.bak-*` siblings of each file (and historical tarballs under `/root/`).
-- **WORDPRESS (WS2):** real WP Page **"BASILISK III — The Best Computer"**
+- **WORDPRESS (WS2):** real WP Page **"BASILISK III"**
   (post 44961, slug `basilisk-iii`, published, hero render as featured image) at
   **https://robertpelloni.com/basilisk-iii/** — tiers at current prices, catalog v2 counts,
   deposit-terms line, CTAs to /shop/ and /basilisk_iii/. Site menu ("Menu", the site's only
@@ -66,9 +66,9 @@ All renders labelled as concept renders wherever used.*
 
 ## HERO
 
-**THE BEST COMPUTER**
+**BASILISK III**
 
-Not the best *parts*. The best **computer** — the one that arrives with every creative tool
+Not a parts list — a finished creative civilization in a box: the machine that arrives with every creative tool
 installed, patched, and configured, an AI that operates the software with you, and a teacher
 included until you can fly it.
 
@@ -116,7 +116,7 @@ everything still opens. That's the point.
 | | |
 |---|---|
 | **THE ENVIRONMENT — $999 early bird** ($1,499 standard) | The whole software environment + AI harness for the machine you already own. 4 lessons. **On sale now.** |
-| **THE BEST COMPUTER — $40,000** | The flagship. Everything, maxed. 10 lessons, 2 years of updates. **Wave 1: 3 slots, direct only.** |
+| **BASILISK III — $40,000** | The flagship. Everything, maxed. 10 lessons, 2 years of updates. **Wave 1: 3 slots, direct only.** |
 | **BASILISK III APEX — $57,999** | The flagship with the RTX PRO 6000 Blackwell 96GB. **Wave 1: inquiry / wire-quote only** — not a checkout item. |
 | **STUDIO — $14,999** | Future waves / inquiry only — not a Wave 1 offer. |
 | **TAKE OVER THE WORLD KIT — $69,999** | Future waves / inquiry only — not a Wave 1 offer. 10 numbered units. |
