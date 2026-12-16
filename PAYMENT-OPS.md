@@ -44,6 +44,17 @@ Together these literally allow a parts PO on a cleared $20,000 deposit that is *
 
 This keeps the published "deposit to start" promise true (work starts) while not buying parts with money we don't have.
 
+## Parts-order tranches — ADOPTED by Robert Dec 15, 2026
+
+*The mechanics under the approved operating rule above (Dec 12): the rule gates every parts PO on received funds; the tranches are how a Flagship build is sequenced inside that gate. Adopted by Robert Dec 15, 2026.*
+
+- The **deposit ($20,000)** starts work: slot reservation, imaging, sourcing quotes locked, build sheet opened (per the operating rule).
+- Parts are ordered in **two tranches**:
+  - **Tranche 1 — on deposit clearing:** the long-lead, price-stable core (board / case / PSU / cooling / storage), ≈ **$5–6k**.
+  - **Tranche 2 — the big three:** CPU $7,671 + GPU $6,499 + RAM $4,867 = **$19,037**. Ordered **only** when cumulative received funds ≥ landed COGS (**$28,065**) — i.e. after a **"parts-clearing payment"** of ≈ **$8,500–$10,000** brings the buyer to ≈ **75%** of the system price. Balance before shipment, as published.
+- **One build at a time** until Unit 001 ships.
+- Before **every** PO, run the check: deposit − parts − tax − shipping − contingency. If it doesn't clear, the PO waits.
+
 ## Wire / ACH paragraph (paste-ready — fill the bracketed fields)
 
 > **Flagship & APEX — wire or ACH preferred.** Card is available for the Flagship deposit; balance by wire/ACH avoids processing fees and is required for APEX quotes.
