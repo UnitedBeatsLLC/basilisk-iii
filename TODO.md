@@ -5,7 +5,7 @@ Last pass: 2026-12-11 (Bobbi, loop 4b024fe9 pass 3, `0.9.3`). Status source of t
 ## P0 — gating / honesty (all remaining items are Robert/physical — software side is done)
 - [ ] **QA-gate rehearsal on pink** (BUILD.md §4A / §4A.1 frozen protocol) — golden image from catalog v2 → restore to **spare blank NVMe only** (NEVER pink's working drives) → clean boot → 4 unattended tasks (DAW track, captioned video, image gen, game scene) → reboot + repeat critical checks → record + publish timestamped QA log → LOCK golden image. **All 10 pink disks are live NTFS (C/D/F/G/I/J/K/L/M/N) — hard-blocked.** Protocol FROZEN. Do not start until Robert plugs a blank spare or names a drive he accepts losing.
 - [ ] **Stripe flagship DEPOSIT description still promises pre-Christmas delivery.** Exact old/new text + Dashboard path in `PAYMENT-OPS.md`. **Robert-only** — CDP Edge has no Stripe session; no United Beats API key on pink / Hetzner / repo / `~/.stripe`. (Hetzner keys are HyperNexus and do not own these links.)
-- [ ] **Parts-PO rule confirm** (Robert): issue a parts PO only when received funds ≥ that unit's landed COGS (flagship $28,065 / APEX $37,616). Deposit $20k is $8,065 short. Operating rule adopted in `PAYMENT-OPS.md` until he rules otherwise.
+- [x] **Parts-PO rule** — APPROVED by Robert Dec 12, 2026, IN FORCE (received ≥ COGS). Two-tranche parts-order structure ADOPTED Dec 15 (`PAYMENT-OPS.md`).
 - [x] **CAMPAIGN fallback language** — DONE Dec 10 (pass 1). Live on all 6 surfaces. Internal current-copy specs also cleaned Dec 11 (WEBSITE/CAMPAIGN/BUILD/ROADMAP) so Christmas wording cannot be re-pasted.
 - [ ] Publish rehearsal recording + timestamped QA log to sales pages (blocked on the rehearsal).
 
@@ -14,13 +14,13 @@ Last pass: 2026-12-11 (Bobbi, loop 4b024fe9 pass 3, `0.9.3`). Status source of t
 - [x] **Hero preload** — DONE Dec 11 (pass 2).
 - [x] **WP 44961 re-verified Dec 11** — already clean. Do not re-edit.
 - [x] **Invoice template** — DONE Dec 11 (pass 3), in `PAYMENT-OPS.md`.
-- [x] **Launch post drafts** — DONE Dec 11 (pass 3), in `CAMPAIGN.md` ("LAUNCH POST DRAFTS"). **Nothing posts until Robert says go.**
+- [x] **Launch posts** — RELEASED by Robert Dec 12. Facebook long post PUBLISHED (profile). **X + LinkedIn still pending** (browser-route only).
 - [x] **Checkout-copy CDP sweep + residue scanner** — DONE Dec 11 (pass 3): `scripts/checkout-copy-sweep.mjs`, `scripts/residue-scan.py`.
 - [ ] Payment readiness: wire/ACH bank fields (Robert). Template ready in `PAYMENT-OPS.md`.
 - [ ] Google Merchant Center (Robert's Google sign-in) — CDP profile is logged out of Google.
 - [ ] PCPartPicker: needs working username or browser takeover.
 - [ ] Video: 3–5 min real screen-capture of rehearsal / superdawmcp track + Robert 30s intro. No CGI. Blocked on rehearsal.
-- [ ] **Robert says go on launch posts** (drafts are ready).
+- [ ] **X + LinkedIn launch posts** (Robert released Dec 12; Facebook published). Browser-route only - post the CAMPAIGN.md drafts when a browser route is available.
 
 ## P2 — copy / polish residue
 - [x] Confirm joke slogan stays OFF public pages — VERIFIED Dec 10 + Dec 11 CDP (all 5 surfaces).

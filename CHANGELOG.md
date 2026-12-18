@@ -2,6 +2,22 @@
 
 Format: newest first. Version string comes from `VERSION.md`.
 
+## 0.9.3 (cont.) - 2026-12-12..18 - Robert decisions + builder-prompt transition
+### Added (Robert, via origin)
+- **Parts-PO operating rule APPROVED Dec 12** - parts PO issued only when received funds >= that unit's landed COGS (`PAYMENT-OPS.md`).
+- **Two-tranche parts-order structure ADOPTED Dec 15** (`PAYMENT-OPS.md`).
+- **Launch posts RELEASED Dec 12** - Facebook long post published (profile). X + LinkedIn remain browser-route only.
+- **Branding sweep Dec 15** - THE BEST COMPUTER -> BASILISK III across BUILD/CAMPAIGN/DESIGN/PARTS/README/REPLAN/VISION/WEBSITE/merchant feed.
+- `prompts.txt` - canonical builder prompt committed to the repo (2026-12-18).
+- Keep-warm governance docs committed: `GOLDEN-IMAGE.md`, `QA-LOG-TEMPLATE.md`, `WHITE-LABEL.md`; `IDEAS.md` pointers.
+
+### Changed
+- `TODO.md` / `HANDOFF.md` resynced to the Dec 12-15 Robert decisions (they were stale at drafts-only / rule-pending).
+
+### Known residue
+- `CAMPAIGN.md` long-post line still carries pre-sweep "The Best Computer" tagline (Facebook post already published with it).
+- `schematics/hardware.svg` title still says THE BEST COMPUTER (PNG render likewise).
+
 ## 0.9.3 — 2026-12-11 — wave1-ops-complete
 ### Added
 - `PAYMENT-OPS.md` invoice template (Flagship/APEX balance, wire/ACH, terms matching published copy).

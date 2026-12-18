@@ -3,9 +3,9 @@
 Updated each time the autonomous loop pass concludes or context is tight.
 
 ## Last pass
-- **When:** 2026-12-11 (loop job `4b024fe9`, pass 3 — "keep going until all tasks are complete").
+- **When:** 2026-12-18 (builder-prompt transition cycle; prior loop pass 2026-12-11).
 - **Who:** Bobbi (MiMo Desktop session `ses_ffe5d9f0f599bffe5PMlbIIEwQ`).
-- **Repo:** committing `0.9.3` (wave1-ops-complete).
+- **Repo:** `0.9.3` + merged Robert Dec 12-15 decisions (parts-PO in force, two-tranche, branding sweep, launch posts released). HEAD after sync-merge push.
 
 ## What pass 3 shipped
 1. **Invoice template** (Flagship/APEX balance, wire/ACH, terms matching published copy) in `PAYMENT-OPS.md`.
@@ -21,12 +21,12 @@ Updated each time the autonomous loop pass concludes or context is tight.
 |---|---|---|
 | QA-gate rehearsal | All 10 pink disks live NTFS (C/D/F/G/I/J/K/L/M/N). Never image working drives. | Robert plugs blank spare NVMe or names a drive he accepts losing |
 | Stripe deposit description | CDP Edge has no Stripe session; no UB API key anywhere. Hetzner keys = HyperNexus (wrong account). | Robert Dashboard edit (paste-ready text in PAYMENT-OPS.md) or drop a UB key in the Secure Vault |
-| Parts-PO rule | Deposit $20k < COGS $28,065. Operating rule adopted; needs formal OK. | Robert confirm/override |
+| ~~Parts-PO rule~~ | **CLOSED** — APPROVED by Robert Dec 12, IN FORCE. Two-tranche structure adopted Dec 15. | Done |
 | Google Merchant Center | CDP profile logged out of Google. | Robert sign-in |
 | PCPartPicker | Saved login rejected twice. | Robert username or browser takeover |
 | Wire/ACH bank fields | Only Robert has them. | Robert fills PAYMENT-OPS.md brackets |
 | Watch-rig HDMI / flags / retention | Physical + policy. | Robert at the desk |
-| Launch posts | Hard rule: nothing posted without explicit go. Drafts ready. | Robert says go |
+| X + LinkedIn posts | RELEASED Dec 12. Facebook PUBLISHED. X + LinkedIn pending — browser-route only. | Browser route / Robert posts |
 | Proof video | Needs the rehearsal. | After NVMe |
 
 ## Non-obvious discoveries (cumulative)
