@@ -15,8 +15,8 @@ Format: newest first. Version string comes from `VERSION.md`.
 - `TODO.md` / `HANDOFF.md` resynced to the Dec 12-15 Robert decisions (they were stale at drafts-only / rule-pending).
 
 ### Known residue
-- `CAMPAIGN.md` long-post line still carries pre-sweep "The Best Computer" tagline (Facebook post already published with it).
-- `schematics/hardware.svg` title still says THE BEST COMPUTER (PNG render likewise).
+- Branding residue **closed this cycle**: `schematics/hardware.svg` title + `hardware.png` re-render now say BASILISK III; pending LinkedIn draft line dropped the pre-sweep "The Best Computer" tagline (Facebook-published Dec 12 post still carries it — noted in CAMPAIGN.md).
+
 
 ## 0.9.3 — 2026-12-11 — wave1-ops-complete
 ### Added

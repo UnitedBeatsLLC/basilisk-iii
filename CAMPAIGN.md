@@ -206,11 +206,11 @@ hardware follows cleared funds and the gate, never the other way around.*
 - [ ] Confirm the joke slogan stays OFF the public pages (DESIGN.md §10 — builder's-plate easter egg only)
 - [ ] Video: 3–5 min screen-capture of the rehearsal / superdawmcp building a track (real footage), Robert to camera for 30 sec intro. No CGI product video.
 - [ ] Payment readiness for direct orders (wire/ACH details for flagship/APEX quotes; card path for Environment) — don't count unsettled payments as capital
-- [x] Launch post drafts — **written Dec 11, see "LAUNCH POST DRAFTS" below. Nothing posts until Robert says go.**
+- [x] Launch posts — **RELEASED by Robert Dec 12.** Facebook long post PUBLISHED (profile). X + LinkedIn pending (browser-route only). See "LAUNCH POST DRAFTS" below.
 
 ## LAUNCH POST DRAFTS (2026-12-11)
 
-*RELEASED by Robert Dec 12, 2026 ("launch posts go") — carrying the fallback honesty language; the QA-gate rehearsal has NOT run and no post claims it has. Facebook (long post): PUBLISHED Dec 12, 2026 on Robert's profile — https://facebook.com/100004722252940/posts/pfbid028RJMzuBdKa23KwKv9FpxdfzPbeqwfUKgxBp4vjZF7hzvAjLwDwDkvwSS7PCFSRY9l/ (the United Beats Page route caps post text at 1,024 characters via the CLI, so the 1,157-character draft ran at full length on the profile). X (short post) and LinkedIn (long post): pending — both are browser-route only, no connector. Builder-note: optional, not yet posted. Concept renders stay labelled. No Christmas language. No joke slogan. Legal line "United Beats LLC" on anything public.*
+*RELEASED by Robert Dec 12, 2026 ("launch posts go") — carrying the fallback honesty language; the QA-gate rehearsal has NOT run and no post claims it has. Facebook (long post): PUBLISHED Dec 12, 2026 on Robert's profile — https://facebook.com/100004722252940/posts/pfbid028RJMzuBdKa23KwKv9FpxdfzPbeqwfUKgxBp4vjZF7hzvAjLwDwDkvwSS7PCFSRY9l/ (the United Beats Page route caps post text at 1,024 characters via the CLI, so the 1,157-character draft ran at full length on the profile). Note: the Facebook-published Dec 12 long post carried the pre-sweep tagline "The Best Computer" (branding sweep THE BEST COMPUTER -> BASILISK III landed Dec 15); the LinkedIn draft below is post-sweep. X (short post) and LinkedIn (long post): pending — both are browser-route only, no connector. Builder-note: optional, not yet posted. Concept renders stay labelled. No Christmas language. No joke slogan. Legal line "United Beats LLC" on anything public.*
 
 ### Short (X/Twitter, ~280 chars)
 ```
@@ -225,7 +225,7 @@ unitedbeats.org/basilisk_iii/
 
 ### LinkedIn / Facebook (longer)
 ```
-Today we're opening Wave 1 of BASILISK III — The Best Computer.
+Today we're opening Wave 1 of BASILISK III.
 
 This isn't another tower with a sticker on it. It's a finished creative civilization in a box:
 • The best hardware money can buy, assembled and tuned
