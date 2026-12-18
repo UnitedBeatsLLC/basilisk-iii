@@ -1,4 +1,4 @@
-# DESIGN.md — THE BEST COMPUTER: The Whole Design
+# DESIGN.md — BASILISK III: The Whole Design
 
 *Prepared Dec 3, 2026 · live-state refresh Dec 11, 2026. Wave 1 sales pages + Stripe are live (see WEBSITE.md LIVE STATE + VERSION.md). QA-gate rehearsal proof still missing — 1.0.0 stays reserved for golden-image LOCKED.*
 
@@ -6,7 +6,7 @@
 
 ## 1. The product in one sentence
 
-**THE BEST COMPUTER is not a parts list — it's a finished creative civilization in a box:** the best
+**BASILISK III is not a parts list — it's a finished creative civilization in a box:** the best
 hardware money can buy, a hand-built software environment with every serious creative and AI tool
 preinstalled, patched, and configured, an AI harness wired into that software through MCP so the AI can
 *drive the tools live with you*, your project files always yours, and free lessons until you can fly it.
@@ -80,7 +80,7 @@ harness, the patch stream — is one, and it evolves as one.
 |---|---:|---|
 | **THE ENVIRONMENT** (image-only) | **$1,499** (Early Bird $999, first 100) | The complete software environment + AI/MCP harness as a supported installer/image for your own machine (min spec applies), remote install assist, 4 lessons, 1 yr updates. |
 | **STUDIO** | **$14,999** | 9950X3D / 128GB / RTX 5080 / 8TB flash workstation (PARTS.md), full environment, 8 lessons, 1 yr Environment subscription included. |
-| **THE BEST COMPUTER** (flagship) | **$40,000** | Threadripper PRO 9985WX 64-core / 256GB ECC / RTX 5090 / 16TB flash / RME audio (PARTS.md), full environment + every add-in, 10 lessons incl. 2 in-person-or-live-studio sessions, 2 yrs Environment subscription, priority support line. |
+| **BASILISK III** (flagship) | **$40,000** | Threadripper PRO 9985WX 64-core / 256GB ECC / RTX 5090 / 16TB flash / RME audio (PARTS.md), full environment + every add-in, 10 lessons incl. 2 in-person-or-live-studio sessions, 2 yrs Environment subscription, priority support line. |
 | **BASILISK III APEX** | **$57,999** | The flagship, unchanged in every slot except one: the RTX 5090 is swapped for the **RTX PRO 6000 Blackwell 96GB** — the card that runs 70B-class local models and full video pipelines entirely in VRAM. Same board, case, storage, RME audio, environment, 10 lessons incl. 2 studio sessions, 2 yrs subscription, priority line, numbered builder's plate. COGS $37,616 (PARTS.md, math shown). **Repriced Dec 5, 2026** from $49,999 (council consensus — the old price was margin-inverted, see PARTS.md); **Wave 1: inquiry / wire-quote only, not a checkout item.** |
 | **TAKE OVER THE WORLD KIT** | **$69,999** (limit 10, numbered) | 9995WX 96-core / RTX PRO 6000 96GB / 512GB ECC / 24TB flash, dual 6K monitors, Push 3, white-glove delivery & setup, 12 lessons, 3 yrs subscription, direct line to the builder. |
 
@@ -235,6 +235,6 @@ them the week the prototype is built (BUILD.md timeline).
 
 ## 11. Names & assets
 
-Product: **THE BEST COMPUTER** · Builder: Robert Pelloni / United Beats LLC (Michigan, filed Nov 10,
+Product: **BASILISK III** · Builder: Robert Pelloni / United Beats LLC (Michigan, filed Nov 10,
 2026) · Proof assets: superdawmcp (github.com/robertpelloni/superdawmcp), TormentNexus/HyperNexus,
 bob's game · Schematics: SCHEMATICS.md · Software design: SOFTWARE.md · Build pipeline: BUILD.md.

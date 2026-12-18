@@ -10,7 +10,7 @@ bottom are historical research, not a launch plan. Full replan: REPLAN-2026-12-0
 ---
 
 ## Campaign title
-**THE BEST COMPUTER — The AI Creative Workstation That Arrives Already Knowing How**
+**BASILISK III — The AI Creative Workstation That Arrives Already Knowing How**
 
 ## Subtitle
 A flagship workstation with every creative tool preinstalled and patched, an AI harness wired into
@@ -38,7 +38,7 @@ application installed, licensed, patched, and configured; an AI that doesn't jus
 music, your video, your code — it **opens the software and does the work with you**; and a teacher
 included in the price until you can fly it yourself.
 
-That's THE BEST COMPUTER.
+That's BASILISK III.
 
 ### Watch it work before you pledge a dollar.
 
@@ -105,7 +105,7 @@ systems architect, builder of TormentNexus and superdawmcp — building under Un
 |---|---:|---|---|
 | **THE ENVIRONMENT — Early Bird** (limit 100) | $999 | **On sale now (digital).** The full software environment + AI/MCP harness for your own machine (min spec in FAQ), remote install assist, 4 lessons, 1 yr updates | Immediate / rolling |
 | **THE ENVIRONMENT** | $1,499 | **On sale now (digital).** Same as Early Bird, standard price | Immediate / rolling |
-| **THE BEST COMPUTER** (flagship) | $40,000 | **Wave 1: max 3 slots, direct only.** Full flagship BOM (page + FAQ), every add-in, 10 lessons incl. 2 studio sessions, 2 yrs subscription, priority line, numbered builder's plate. **Built to order. Estimated delivery 3-4 weeks from deposit** — see Terms | Built to order, funded order; QA gate before ship |
+| **BASILISK III** (flagship) | $40,000 | **Wave 1: max 3 slots, direct only.** Full flagship BOM (page + FAQ), every add-in, 10 lessons incl. 2 studio sessions, 2 yrs subscription, priority line, numbered builder's plate. **Built to order. Estimated delivery 3-4 weeks from deposit** — see Terms | Built to order, funded order; QA gate before ship |
 | **BASILISK III APEX** | $57,999 | **Wave 1: INQUIRY / WIRE-QUOTE ONLY — not a checkout item.** The flagship with one swap: **RTX PRO 6000 Blackwell 96GB** in place of the RTX 5090 — 70B-class local models and full video pipelines entirely in VRAM. Same everything else: 64-core Threadripper PRO, 256GB ECC, 16TB flash, RME interface, every add-in, 10 lessons incl. 2 studio sessions, 2 yrs subscription, priority line, numbered builder's plate | Quoted per inquiry |
 | **STUDIO** | $14,999 | **Not a Wave 1 offer** — future waves / inquiry only | — |
 | **TAKE OVER THE WORLD KIT** | $69,999 | **Not a Wave 1 offer** — future waves / inquiry only | — |
@@ -208,9 +208,9 @@ hardware follows cleared funds and the gate, never the other way around.*
 - [ ] Payment readiness for direct orders (wire/ACH details for flagship/APEX quotes; card path for Environment) — don't count unsettled payments as capital
 - [x] Launch post drafts — **written Dec 11, see "LAUNCH POST DRAFTS" below. Nothing posts until Robert says go.**
 
-## LAUNCH POST DRAFTS (2026-12-11 — DRAFTS ONLY, DO NOT POST)
+## LAUNCH POST DRAFTS (2026-12-11)
 
-*Gate: these go out only after the QA-gate rehearsal log exists and Robert says go. Concept renders must stay labelled. No Christmas language. No joke slogan. Legal line "United Beats LLC" on anything public.*
+*RELEASED by Robert Dec 12, 2026 ("launch posts go") — carrying the fallback honesty language; the QA-gate rehearsal has NOT run and no post claims it has. Facebook (long post): PUBLISHED Dec 12, 2026 on Robert's profile — https://facebook.com/100004722252940/posts/pfbid028RJMzuBdKa23KwKv9FpxdfzPbeqwfUKgxBp4vjZF7hzvAjLwDwDkvwSS7PCFSRY9l/ (the United Beats Page route caps post text at 1,024 characters via the CLI, so the 1,157-character draft ran at full length on the profile). X (short post) and LinkedIn (long post): pending — both are browser-route only, no connector. Builder-note: optional, not yet posted. Concept renders stay labelled. No Christmas language. No joke slogan. Legal line "United Beats LLC" on anything public.*
 
 ### Short (X/Twitter, ~280 chars)
 ```
