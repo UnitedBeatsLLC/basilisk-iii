@@ -1,6 +1,6 @@
 # TODO.md — immediate work (updated by autonomous loop passes)
 
-Last pass: 2026-12-11 (Bobbi, loop 4b024fe9 pass 3, `0.9.3`). Status source of truth is this file + REPLAN-2026-12-05.md + CAMPAIGN.md checklist.
+Last pass: 2026-12-19 (Bobbi, prompt-adoption v3 + builder tick 1, `0.9.3`). Status source of truth is this file + `report.md` + REPLAN-2026-12-05.md + CAMPAIGN.md checklist.
 
 ## P0 — gating / honesty (all remaining items are Robert/physical — software side is done)
 - [ ] **QA-gate rehearsal on pink** (BUILD.md §4A / §4A.1 frozen protocol) — golden image from catalog v2 → restore to **spare blank NVMe only** (NEVER pink's working drives) → clean boot → 4 unattended tasks (DAW track, captioned video, image gen, game scene) → reboot + repeat critical checks → record + publish timestamped QA log → LOCK golden image. **All 10 pink disks are live NTFS (C/D/F/G/I/J/K/L/M/N) — hard-blocked.** Protocol FROZEN. Do not start until Robert plugs a blank spare or names a drive he accepts losing.

@@ -29,7 +29,14 @@ Read `HANDOFF.md`, `MEMORY.md`, `TODO.md`, `IDEAS.md`, `VISION.md`, `VERSION.md`
 - `IDEAS.md` §5 still cited the Dec 18 *morning* always-show ruling. Corrected to the 22:41 FINAL One UI ruling.
 
 ### 5. Loop
-- `/loop 29m` rounded to **30m** (`*/30 * * * *`) — 29 does not divide 60 cleanly; 30 is the nearest even interval.
+- `/loop 29m` rounded to **30m** (`*/30 * * * *`) — 29 does not divide 60 cleanly; 30 is the nearest even interval. Job id `7b49def2`.
+
+### 6. Builder tick 1 (this cycle) — **verified**
+- Hash re-check after commit: `prompt-cycle.txt` and `prompts.txt` still `33c2adec…` (`.gitattributes` LF lock in place).
+- Git: clean, in sync with origin, pushed `6fdbf42`.
+- Edge CDP `:9222` is **up** (Edg/159.0.4402.70).
+- Software-side `TODO.md` remains fully done. No new actionable software work; remaining items are Robert/physical. **Idle — do not manufacture work.**
+- Tier 3 keep-warm: doc-drift fix (VISION/IDEAS One UI doctrine) counts as this cycle's keep-warm slice.
 
 ### Blockers (unchanged, not software)
 See `HANDOFF.md` blocker table. QA-gate rehearsal still hard-blocked on a blank spare NVMe.
