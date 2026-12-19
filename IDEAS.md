@@ -9,8 +9,8 @@ These are deliberately aggressive / creative. None of this is authorized work �
 4. **Lessons as a moat ladder.** Free curriculum with every tier, then studio sessions, then a paid advanced track. Content compounds; hardware doesn't.
 
 ## UI / parity
-5. **standard / advanced toggle** on the sales pages and future buyer portal: `standard` = Falcon NW / Origin / Maingear mental model (zero friction); `advanced` = our full power (BOM explorer, catalog v2 browser, AI-wiring column, patch queue). Never delete advanced; never clutter standard.
-6. **Competitive element audit sheet** before any page refactor: element → user intent → placement → copy → behavior → parity/advanced mapping.
+5. **Parity-first, always-show** (Robert's Dec 18 ruling — supersedes the old standard/advanced toggle idea). Match the competitor mental model; every capability is always visible. Organize with tabs/sections/ordering — organizing is not hiding. Never delete or gate a feature to make a surface pass; fix the backing until reality matches the surface.
+6. **Competitive element audit sheet** before any page refactor: element → user intent → placement → copy → behavior → parity mapping (always-show).
 7. **White-label readiness.** Layout/spacing/contrast/control-visibility checklist so a tenant theme swap can't break affordances. Checklist at `WHITE-LABEL.md` (pink-side gate). PARITY doctrine lives on Muse sandbox (`sandbox://workspace/best-computer/PARITY.md`) — pull into this repo if we ever need it on pink.
 
 ## Ops / system
@@ -21,7 +21,7 @@ These are deliberately aggressive / creative. None of this is authorized work �
 ## Process
 11. **Dual-agent QA is the default.** Every surface gets Edge CDP + Muse internal-browser sweep; discrepancies (CORS, SameSite, localhost leaks) are defects, not noise.
 12. **Consensus before pivots.** Major architectural calls get Gemini + ChatGPT + Muse blunt critique first (common-sense pragmatism over rubber-stamping). Log dissent; execute consensus.
-13. **Checkout-copy CDP sweep as a standing check.** Payment-link descriptions are buyer-facing money copy and drift silently (the flagship deposit still carries a pre-Christmas line while the sales pages are clean). Add a tiny CDP pass that dumps `innerText` of each `buy.stripe.com` link into the QA log alongside the static-page residue scan. Cheap, catches honesty gaps on the actual money surface.
+13. ~~Checkout-copy CDP sweep as a standing check.~~ **DONE** — `scripts/checkout-copy-sweep.mjs` is the standing check (dumps `innerText` of each `buy.stripe.com` link, flags honesty residue). Built Dec 11; re-ran clean Dec 18 after the flagship deposit description dropped its pre-Christmas line.
 
 ## Rejected (so we don't re-litigate)
 - Indiegogo Dec 10 hardware launch — decoupled Dec 5.
