@@ -48,9 +48,11 @@ async function evalTab(id, expression) {
 function sleep(ms) { return new Promise((r) => setTimeout(r, ms)); }
 
 const report = [];
+const openedTabs = [];
 for (const link of LINKS) {
   try {
     const tab = await openTab(link.url);
+    if (tab?.id) openedTabs.push(tab.id);
     await sleep(5000); // SPA render
     let text = String(await evalTab(tab.id, "document.body.innerText.slice(0,2500)") || "");
     if (!text.trim()) {
@@ -66,6 +68,10 @@ for (const link of LINKS) {
   } catch (err) {
     report.push({ sku: link.sku, url: link.url, ok: false, error: String(err) });
   }
+}
+// Close only the audit tabs we opened — never user tabs.
+for (const id of openedTabs) {
+  try { await fetch(base + "/json/close/" + id); } catch { /* already gone */ }
 }
 console.log(JSON.stringify({ when: new Date().toISOString(), report }, null, 2));
 process.exit(report.every((r) => r.ok) ? 0 : 1);

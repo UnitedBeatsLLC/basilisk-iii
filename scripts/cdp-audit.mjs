@@ -57,14 +57,8 @@ function connect(wsUrl) {
   });
 }
 
-const consoleErrors = [];
-const pageErrors = [];
-const failedNet = [];
-const netAll = [];
 
-const report = [];
-
-function wireListeners(on) {
+function wireListeners(on, consoleErrors, pageErrors, failedNet, netAll) {
   on((m) => {
     if (m.method === "Runtime.consoleAPICalled" && (m.params.type === "error" || m.params.type === "warning")) {
       const args = (m.params.args || []).map((a) => a.value ?? a.description ?? "").join(" ");
@@ -91,75 +85,97 @@ function wireListeners(on) {
   });
 }
 
-const target = await createTarget("about:blank");
-const { send, on, close } = await connect(target.webSocketDebuggerUrl);
-wireListeners(on);
-await send("Runtime.enable");
-await send("Log.enable");
-await send("Network.enable");
-await send("Page.enable");
-// Prefer a normal desktop viewport
-await send("Emulation.setDeviceMetricsOverride", { width: 1440, height: 900, deviceScaleFactor: 1, mobile: false });
 
-for (const url of urls) {
-  consoleErrors.length = 0;
-  pageErrors.length = 0;
-  failedNet.length = 0;
-  netAll.length = 0;
-  const t0 = Date.now();
-  await send("Page.navigate", { url });
-  // wait for load-ish
-  for (let i = 0; i < 20; i++) {
-    await sleep(250);
-    const r = await send("Runtime.evaluate", {
-      expression: "document.readyState",
-      returnByValue: true,
-    });
-    if (r.result?.value === "complete") break;
-  }
-  await sleep(800);
-  const sample = await send("Runtime.evaluate", {
-    expression: `(() => ({
-      url: location.href,
-      title: document.title,
-      ready: document.readyState,
-      overflowX: document.documentElement.scrollWidth > document.documentElement.clientWidth + 2,
-      h1: (document.querySelector('h1')?.innerText || '').slice(0,80),
-      anchors: [...document.querySelectorAll('a[href^="#"]')].map(a => {
-        const id = a.getAttribute('href').slice(1);
-        return { id, exists: !!document.getElementById(id) };
-      }),
-      deadAnchors: [...document.querySelectorAll('a[href^="#"]')].map(a => a.getAttribute('href').slice(1)).filter(id => id && !document.getElementById(id)),
-      ctas: [...document.querySelectorAll('a,button')].map(a => ({
-        text: (a.innerText || a.getAttribute('aria-label') || '').trim().slice(0,70),
-        href: a.getAttribute('href') || ''
-      })).filter(x => /buy|reserve|stripe|deposit|order|inquiry|shop|download/i.test(x.text + x.href)).slice(0, 20),
-      brokenImgs: [...document.images].filter(i => i.complete && i.naturalWidth === 0).map(i => i.src).slice(0, 10),
-      imgCount: document.images.length,
-    }))()`,
-    returnByValue: true,
-    awaitPromise: true,
-  });
-  const snap = sample.result?.value || {};
-  report.push({
-    url,
-    elapsedMs: Date.now() - t0,
-    finalUrl: snap.url,
-    title: snap.title,
-    overflowX: snap.overflowX,
-    h1: snap.h1,
-    deadAnchors: snap.deadAnchors,
-    ctas: snap.ctas,
-    brokenImgs: snap.brokenImgs,
-    imgCount: snap.imgCount,
-    consoleErrors: consoleErrors.slice(),
-    pageErrors: pageErrors.slice(),
-    failedNet: failedNet.slice(),
-    netCount: netAll.length,
-    status4xx5xx: netAll.filter((n) => n.status >= 400),
-  });
-  console.error("audited " + url + " in " + (Date.now() - t0) + "ms, failedNet=" + failedNet.length + " consoleErr=" + consoleErrors.length);
+// Fresh target + fresh WS per URL. Reusing one navigated target flakes:
+// Runtime.evaluate times out after cross-origin navigations on this box.
+async function closeTarget(id) {
+  try { await fetch(base + "/json/close/" + id); } catch { /* already gone */ }
 }
 
-close();
-console.log(JSON.stringify({ ok: true, report }, null, 2));
+async function auditOne(url) {
+  const consoleErrors = [];
+  const pageErrors = [];
+  const failedNet = [];
+  const netAll = [];
+  const t0 = Date.now();
+  const target = await createTarget("about:blank");
+  let send, on, close;
+  try {
+    ({ send, on, close } = await connect(target.webSocketDebuggerUrl));
+  } catch (err) {
+    await closeTarget(target.id);
+    return { url, ok: false, error: "ws connect failed: " + String(err) };
+  }
+  wireListeners(on, consoleErrors, pageErrors, failedNet, netAll);
+  try {
+    await send("Runtime.enable");
+    await send("Log.enable");
+    await send("Network.enable");
+    await send("Page.enable");
+        await send("Emulation.setDeviceMetricsOverride", { width: 1440, height: 900, deviceScaleFactor: 1, mobile: false });
+    await send("Page.navigate", { url });
+    // wait for load-ish
+    let ready = "";
+    for (let i = 0; i < 24; i++) {
+      await sleep(250);
+      try {
+        const r = await send("Runtime.evaluate", { expression: "document.readyState", returnByValue: true });
+        ready = r.result?.value || "";
+        if (ready === "complete") break;
+      } catch { /* context may be swapping during load */ }
+    }
+    await sleep(800);
+    const sample = await send("Runtime.evaluate", {
+      expression: `(() => ({
+        url: location.href,
+        title: document.title,
+        ready: document.readyState,
+        overflowX: document.documentElement.scrollWidth > document.documentElement.clientWidth + 2,
+        h1: (document.querySelector('h1')?.innerText || '').slice(0,80),
+        deadAnchors: [...document.querySelectorAll('a[href^="#"]')].map(a => a.getAttribute('href').slice(1)).filter(id => id && !document.getElementById(id)),
+        ctas: [...document.querySelectorAll('a,button')].map(a => ({
+          text: (a.innerText || a.getAttribute('aria-label') || '').trim().slice(0,70),
+          href: a.getAttribute('href') || ''
+        })).filter(x => /buy|reserve|stripe|deposit|order|inquiry|shop|download/i.test(x.text + x.href)).slice(0, 20),
+        brokenImgs: [...document.images].filter(i => i.complete && i.naturalWidth === 0).map(i => i.src).slice(0, 10),
+        imgCount: document.images.length,
+      }))()`,
+      returnByValue: true,
+      awaitPromise: true,
+    });
+    const snap = sample.result?.value || {};
+    return {
+      url,
+      ok: failedNet.length === 0 && consoleErrors.length === 0 && pageErrors.length === 0,
+      elapsedMs: Date.now() - t0,
+      finalUrl: snap.url,
+      title: snap.title,
+      overflowX: snap.overflowX,
+      h1: snap.h1,
+      deadAnchors: snap.deadAnchors,
+      ctas: snap.ctas,
+      brokenImgs: snap.brokenImgs,
+      imgCount: snap.imgCount,
+      consoleErrors: consoleErrors.slice(),
+      pageErrors: pageErrors.slice(),
+      failedNet: failedNet.slice(),
+      netCount: netAll.length,
+      status4xx5xx: netAll.filter((n) => n.status >= 400),
+    };
+  } catch (err) {
+    return { url, ok: false, elapsedMs: Date.now() - t0, error: String(err) };
+  } finally {
+    try { close(); } catch { /* ignore */ }
+    await closeTarget(target.id);
+  }
+}
+
+const report = [];
+for (const url of urls) {
+  const row = await auditOne(url);
+  report.push(row);
+  console.error("audited " + url + " ok=" + row.ok + " failedNet=" + (row.failedNet?.length ?? "?") + " consoleErr=" + (row.consoleErrors?.length ?? "?") + (row.error ? " ERR=" + row.error : ""));
+}
+const ok = report.every((r) => r.ok);
+console.log(JSON.stringify({ ok, report }, null, 2));
+process.exit(ok ? 0 : 1);
