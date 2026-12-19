@@ -1,0 +1,4 @@
+# Hash-sensitive canonical builder prompt (v3 SHA-256 33c2adec…)
+# Never CRLF-convert — content hash must stay stable on every checkout.
+prompt-cycle.txt text eol=lf
+prompts.txt text eol=lf

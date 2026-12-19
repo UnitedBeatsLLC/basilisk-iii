@@ -3,14 +3,20 @@
 Updated each time the autonomous loop pass concludes or context is tight.
 
 ## Last pass
-- **When:** 2026-12-18 (builder-prompt adoption v2 + cycle 38).
-- **Who:** Bobbi (MiMoCode session `ses_ffe5d74588a78ffeH8ArrMdlDT`).
-- **Repo:** `0.9.3` at `5a0d7ea` after sync-merge (origin added `BUILDER-PROMPT.md`).
+- **When:** 2026-12-19 (builder-prompt adoption v3 — One UI by Default).
+- **Who:** Bobbi (MiMoCode session `ses_ffe5d7352a30bffeCVxD2h32sQ`).
+- **Repo:** `0.9.3` at `907e908`+ after sync-merge (origin added BUILDER-PROMPT.md v3 section; local added CDP script isolation).
 
-## What pass 4 (cycle 38) shipped
-1. **PROMPT ADOPTION v2 transition** recorded: caught up (report cycles 1-37 + MEMORY/HANDOFF/TODO), sync-merged (fast-forward `bf88f56..5a0d7ea`, no conflicts), builder loop resumed on canonical `prompt-cycle.txt` (13,170 bytes, SHA-256 `eadb1ac0…` — verified).
-2. **`prompts.txt` synced to v2** (was stale v1 10,181-byte `7ead75ea…`; `BUILDER-PROMPT.md` provenance already claimed v2 — now true).
-3. **Flagship DEPOSIT Christmas residue CLOSED.** CDP :9222 came up; `scripts/checkout-copy-sweep.mjs` ran live on all 3 Stripe links — zero residue. Live buyer copy recorded in `PAYMENT-OPS.md`.
+## What this pass (2026-12-19) shipped
+1. **PROMPT ADOPTION v3 transition** recorded in `report.md`: caught up (HANDOFF/MEMORY/TODO/IDEAS/VISION + git), sync-merged (committed `cdp-audit.mjs` per-URL isolation + checkout-sweep tab cleanup; merged origin `e93bd59`; no conflicts; pushed), builder loop resumed on canonical `prompt-cycle.txt`.
+2. **`prompt-cycle.txt` + `prompts.txt` = builder prompt v3**, SHA-256 `33c2adec2c05d3bdb87b05061deee4af519aa06ceed6b3f7d92422ca3f9f2340` — **verified**. One UI by Default (Robert Dec 18 FINAL 22:41).
+3. **Doc drift closed:** `VISION.md` and `IDEAS.md` no longer carry the old `advanced`-toggle / morning-always-show doctrine.
+4. **Remote retargeted** to `https://github.com/UnitedBeatsLLC/basilisk-iii.git` (GitHub moved the repo).
+
+## What pass 4 (cycle 38, Dec 18) shipped
+1. **PROMPT ADOPTION v2 transition** recorded: caught up, sync-merged, builder loop on `prompt-cycle.txt` (13,170 bytes, SHA-256 `eadb1ac0…`).
+2. **`prompts.txt` synced to v2** (was stale v1).
+3. **Flagship DEPOSIT Christmas residue CLOSED.** CDP :9222; `scripts/checkout-copy-sweep.mjs` zero residue on all 3 Stripe links. Live buyer copy in `PAYMENT-OPS.md`.
 
 ## What pass 3 (Dec 11) shipped
 1. **Invoice template** (Flagship/APEX balance, wire/ACH, terms matching published copy) in `PAYMENT-OPS.md`.
@@ -45,11 +51,12 @@ Updated each time the autonomous loop pass concludes or context is tight.
 - Price "missing spaces" was mono-wrapper CSS/JS, not HTML. Do not add spaces to source.
 
 ## Resumption checklist (next tick)
-1. Read `TODO.md`. Everything software-side is done. Remaining items are Robert/physical (see blocker table).
+1. Read `TODO.md` + `report.md`. Everything software-side is done. Remaining items are Robert/physical (see blocker table).
 2. If Robert has since plugged a blank NVMe → start the frozen §4A.1 rehearsal immediately.
 3. Stripe deposit description is CLEAN (Dec 18). Re-run `scripts/checkout-copy-sweep.mjs` only if Robert edits the link again.
 4. If Robert says go on launch posts → use the drafts in `CAMPAIGN.md` (do not invent new copy). X + LinkedIn still pending a browser route.
 5. Tier 3 keep-warm: one small `IDEAS.md` item. No customer-facing pivots.
+6. Builder prompt is **v3** (`prompt-cycle.txt`, SHA `33c2adec…`). One UI by Default. If Robert issues v4, re-run the transition (catch up → sync merge → install + hash-verify → record in `report.md`).
 
 ## Orphaned project processes
 None. (Kill only by PID; never default Edge or user browser tabs.)

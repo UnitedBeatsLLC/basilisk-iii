@@ -2,6 +2,19 @@
 
 Format: newest first. Version string comes from `VERSION.md`.
 
+## 0.9.3 (cont.) - 2026-12-19 - builder-prompt adoption v3 (One UI by Default)
+### Changed
+- `prompt-cycle.txt` + `prompts.txt` updated to the **canonical builder prompt v3** (13,446 bytes UTF-8, SHA-256 `33c2adec2c05d3bdb87b05061deee4af519aa06ceed6b3f7d92422ca3f9f2340`). **One UI by Default** — Robert's Dec 18 FINAL ruling 22:41 (supersedes Standard/Advanced doctrine and the Dec 18 morning always-show removal). Verified hash match.
+- `VISION.md` / `IDEAS.md`: dropped stale `advanced`-toggle / morning-always-show wording; both now state the 22:41 One UI ruling.
+- `scripts/cdp-audit.mjs`: fresh CDP target per URL (reused navigated targets flaked `Runtime.evaluate` after cross-origin navigation).
+- `scripts/checkout-copy-sweep.mjs`: closes only audit tabs it opened.
+
+### Verified
+- Sync merge clean: committed local script work, merged origin `e93bd59` (BUILDER-PROMPT.md v3 section), no conflicts, pushed. Remote retargeted to `https://github.com/UnitedBeatsLLC/basilisk-iii.git` (GitHub moved the repo).
+
+### Still blocked (not software)
+- Blank spare NVMe (QA rehearsal) · Google/PCPartPicker logins · wire/ACH bank fields · watch-rig HDMI · X + LinkedIn posts (browser route).
+
 ## 0.9.3 (cont.) - 2026-12-18 - builder-prompt adoption v2 + Stripe residue close
 ### Changed
 - `prompts.txt` synced to the **canonical builder prompt v2** (13,170 bytes, SHA-256 `eadb1ac0258f0b376a914ef4eb6907750c9671f63719e8f0fcd9b472d3c14e04`). Matches fleet `prompt-cycle.txt` and `BUILDER-PROMPT.md` slot body.

@@ -9,7 +9,7 @@ These are deliberately aggressive / creative. None of this is authorized work �
 4. **Lessons as a moat ladder.** Free curriculum with every tier, then studio sessions, then a paid advanced track. Content compounds; hardware doesn't.
 
 ## UI / parity
-5. **Parity-first, always-show** (Robert's Dec 18 ruling — supersedes the old standard/advanced toggle idea). Match the competitor mental model; every capability is always visible. Organize with tabs/sections/ordering — organizing is not hiding. Never delete or gate a feature to make a surface pass; fix the backing until reality matches the surface.
+5. **Parity-first, One UI by Default** (Robert's Dec 18 FINAL ruling 22:41 — supersedes both the old Standard/Advanced doctrine and the Dec 18 morning always-show removal). Match the competitor mental model on **one interface**; nothing hidden under Advanced. Organize with tabs/sections/ordering — organizing is not hiding. Simple/Advanced split only case-by-case, ruled per surface by Robert. Never delete or gate a feature to make a surface pass; fix the backing until reality matches the surface.
 6. **Competitive element audit sheet** before any page refactor: element → user intent → placement → copy → behavior → parity mapping (always-show).
 7. **White-label readiness.** Layout/spacing/contrast/control-visibility checklist so a tenant theme swap can't break affordances. Checklist at `WHITE-LABEL.md` (pink-side gate). PARITY doctrine lives on Muse sandbox (`sandbox://workspace/best-computer/PARITY.md`) — pull into this repo if we ever need it on pink.
 

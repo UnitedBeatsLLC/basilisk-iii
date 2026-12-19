@@ -19,7 +19,7 @@ Creative professionals and studios who value time over DIY: music producers, vid
 - Order-triggered procurement only — no parts ordered until buyer funds **CLEARED**.
 - Deposit terms (final, Robert approved Dec 5 2026): 50% to start, balance before shipment, non-refundable once parts ordering begins.
 - Nothing published or posted until Robert says go (launch posts, QA proof publication, site edits beyond what he's already approved).
-- PARITY doctrine for customer-facing UI: match Falcon Northwest / Origin / Maingear-class mental model in house skin (obsidian/ivory/gold); unique power behind an `advanced` toggle, never cluttering the default.
+- PARITY doctrine for customer-facing UI (Robert's Dec 18 FINAL ruling 22:41 — **One UI by Default**): match Falcon Northwest / Origin / Maingear-class mental model in house skin (obsidian/ivory/gold). One interface — nothing hidden under Advanced. Organize with tabs/sections/ordering; a Simple/Advanced split is the exception, ruled case-by-case per surface by Robert, never a blanket mode system. Never delete or gate a feature to make a surface pass.
 
 ## What "done" means for Wave 1
 QA-gate rehearsal passes on pink (spare blank NVMe only) → recording + timestamped QA log published on the sales pages → golden image LOCKED → first funded flagship order builds Unit 001 → its photos replace concept renders.
