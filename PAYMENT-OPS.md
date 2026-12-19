@@ -75,29 +75,24 @@ This keeps the published "deposit to start" promise true (work starts) while not
 
 APEX: **no checkout item.** Inquiry → quote → wire/ACH.
 
-### Description audit (CDP, 2026-12-11)
+### Description audit (CDP, 2026-12-11; re-verified 2026-12-18)
 Checkout pages are a client-rendered SPA — always read buyer copy via Edge CDP (`document.body.innerText`), never curl. Status:
 - Env Early Bird — **CLEAN** (`Digital delivery. Early Bird price.`)
 - Env $1,499 — **CLEAN** (`Digital delivery.`)
-- Flagship DEPOSIT — **STILL HAS Christmas residue** (see Robert-only edit below)
+- Flagship DEPOSIT — **CLEAN as of 2026-12-18 CDP sweep.** Christmas / `pre-Christmas` / `funded by Dec` residue is gone. All three links pass `scripts/checkout-copy-sweep.mjs` with zero residue hits.
 
-### Robert-only: flagship DEPOSIT description swap
+### Flagship DEPOSIT description — CLOSED (was Robert-only)
 The BASILISK payment links live on Robert's personal **United Beats** Stripe account. The only `sk_live_`/`rk_live_` keys found on pink / Hetzner / this repo belong to the **HyperNexus** account (`51TxqfgPIS…`) and do **not** own these links. No United Beats API key exists in the workspace, `~/.stripe`, or the repo. **Do not put any key value into this file, MEMORY, or chat.**
 
-**Where:** Stripe Dashboard → Payment Links → flagship DEPOSIT link → edit **Description**. This is a text edit on an existing link — it does **not** create or modify a charge.
+**Live description (verified via CDP `document.body.innerText`, 2026-12-18):**
+> DEPOSIT ONLY toward a BASILISK III Flagship computer (total price $40,000). This payment is the 50% deposit ($20,000) to start your build. Balance of $20,000 is due before shipment. Deposit is non-refundable once parts ordering begins. Parts are ordered only when funds clear; delivery is targeted 3–4 weeks from deposit (target, not a guarantee). Every unit must pass the BASILISK III AI acceptance QA gate before it ships.
 
-**OLD (current — honesty gap):**
-> …Parts are ordered only when funds clear; orders funded by Dec 10 target pre-Christmas US delivery (target, not a guarantee). Every unit must pass the BASILISK III AI acceptance QA gate before it ships.
-
-**NEW (paste-ready, matches the live sales pages):**
-> DEPOSIT ONLY toward a BASILISK III Flagship computer (total price $40,000). This payment is the 50% deposit ($20,000) to start your build. Balance of $20,000 is due before shipment. Deposit is non-refundable once parts ordering begins. Parts are ordered only when funds clear. Wave 1: 3 build slots, built to order. Estimated delivery 3-4 weeks from deposit; every unit passes the QA gate before shipment.
-
-After the swap, re-read the link via CDP and confirm `pre-Christmas` is gone.
+This is a clean variant of the old paste-ready draft (same honesty terms: no Christmas, target-not-guarantee, QA gate). If Robert wants the exact Wave-1-slots wording from the Dec 11 draft instead, the Dashboard edit is still his; the residue gate is already satisfied.
 
 ## Checklist
 - [ ] Robert fills bank fields above (or nukes this section and uses an invoice PDF)
 - [x] Robert confirms the operating rule on parts POs (received ≥ COGS) — **APPROVED Dec 12, 2026**
-- [ ] **Robert edits the flagship DEPOSIT Stripe description** (exact text above) — last Christmas-residue surface on a money page
+- [x] **Flagship DEPOSIT Stripe description cleaned** — Christmas residue GONE. Verified via CDP 2026-12-18 (`scripts/checkout-copy-sweep.mjs`, all 3 links zero residue). Live wording in the audit section above.
 - [ ] E2E Stripe journey tested with a $0/low-amount test product or a live deposit he accepts (we do **not** fire real $20k charges unattended)
 - [ ] Bookkeeping: deposit = deferred revenue until ship; do not treat as income early
 

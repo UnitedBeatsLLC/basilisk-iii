@@ -2,6 +2,18 @@
 
 Format: newest first. Version string comes from `VERSION.md`.
 
+## 0.9.3 (cont.) - 2026-12-18 - builder-prompt adoption v2 + Stripe residue close
+### Changed
+- `prompts.txt` synced to the **canonical builder prompt v2** (13,170 bytes, SHA-256 `eadb1ac0258f0b376a914ef4eb6907750c9671f63719e8f0fcd9b472d3c14e04`). Matches fleet `prompt-cycle.txt` and `BUILDER-PROMPT.md` slot body.
+- `PAYMENT-OPS.md` / `TODO.md` / `HANDOFF.md` / `MEMORY.md`: flagship DEPOSIT Christmas residue marked **CLOSED**.
+
+### Verified (CDP :9222, 2026-12-18)
+- `scripts/checkout-copy-sweep.mjs` ran live against all 3 Stripe payment links: Env EB, Env $1,499, Flagship DEPOSIT — **zero residue hits**. Flagship deposit description no longer carries `pre-Christmas` / `funded by Dec` wording. Live buyer copy recorded in `PAYMENT-OPS.md`.
+- Git sync merge: fast-forwarded origin `bf88f56..5a0d7ea` (`BUILDER-PROMPT.md` added). No conflicts.
+
+### Still blocked (not software)
+- Blank spare NVMe (QA rehearsal) · Google/PCPartPicker logins · wire/ACH bank fields · watch-rig HDMI · X + LinkedIn posts (browser route).
+
 ## 0.9.3 (cont.) - 2026-12-12..18 - Robert decisions + builder-prompt transition
 ### Added (Robert, via origin)
 - **Parts-PO operating rule APPROVED Dec 12** - parts PO issued only when received funds >= that unit's landed COGS (`PAYMENT-OPS.md`).

@@ -4,7 +4,7 @@ Last pass: 2026-12-11 (Bobbi, loop 4b024fe9 pass 3, `0.9.3`). Status source of t
 
 ## P0 — gating / honesty (all remaining items are Robert/physical — software side is done)
 - [ ] **QA-gate rehearsal on pink** (BUILD.md §4A / §4A.1 frozen protocol) — golden image from catalog v2 → restore to **spare blank NVMe only** (NEVER pink's working drives) → clean boot → 4 unattended tasks (DAW track, captioned video, image gen, game scene) → reboot + repeat critical checks → record + publish timestamped QA log → LOCK golden image. **All 10 pink disks are live NTFS (C/D/F/G/I/J/K/L/M/N) — hard-blocked.** Protocol FROZEN. Do not start until Robert plugs a blank spare or names a drive he accepts losing.
-- [ ] **Stripe flagship DEPOSIT description still promises pre-Christmas delivery.** Exact old/new text + Dashboard path in `PAYMENT-OPS.md`. **Robert-only** — CDP Edge has no Stripe session; no United Beats API key on pink / Hetzner / repo / `~/.stripe`. (Hetzner keys are HyperNexus and do not own these links.)
+- [x] **Stripe flagship DEPOSIT description** — **CLEAN as of 2026-12-18.** Christmas / pre-Christmas residue gone. Verified via CDP (`scripts/checkout-copy-sweep.mjs`, all 3 links zero residue). Live wording recorded in `PAYMENT-OPS.md`.
 - [x] **Parts-PO rule** — APPROVED by Robert Dec 12, 2026, IN FORCE (received ≥ COGS). Two-tranche parts-order structure ADOPTED Dec 15 (`PAYMENT-OPS.md`).
 - [x] **CAMPAIGN fallback language** — DONE Dec 10 (pass 1). Live on all 6 surfaces. Internal current-copy specs also cleaned Dec 11 (WEBSITE/CAMPAIGN/BUILD/ROADMAP) so Christmas wording cannot be re-pasted.
 - [ ] Publish rehearsal recording + timestamped QA log to sales pages (blocked on the rehearsal).
